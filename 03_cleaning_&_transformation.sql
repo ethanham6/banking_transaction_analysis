@@ -286,6 +286,7 @@ order by date_month asc
 
 create or replace view banking_transactions.transaction_level as (
 
+
 with duplicate_cte as (
 
 select distinct *
@@ -304,7 +305,16 @@ select
 	initcap(trim(account_type)) as account_type,
 	initcap(trim(transaction_type)) as transaction_type,
 	initcap(trim(category)) as category,
-	initcap(trim(channel)) as channel,
+	case
+		when initcap(trim(channel)) is null
+		or initcap(trim(channel)) in ('')
+		then 'Unknown'
+		when initcap(trim(channel)) in ('Atm')
+		then 'ATM'
+		when initcap(trim(channel)) in ('Ach')
+		then 'ACH'
+		else initcap(trim(channel))
+	end as channel,
 	amount_usd,
 	initcap(trim(status)) as status
 from duplicate_cte
@@ -359,3 +369,28 @@ FROM banking_transactions.transaction_level
 -- The transaction-level view retains 995 rows across all statuses.
 -- Signed amounts are populated for 940 posted transactions.
 -- Net posted cash flow reconciles to $403,594.71.
+
+select 
+	count(*) as total_rows,
+	count(*) filter (where channel in ('Atm', 'Ach')) as value_check,
+	COUNT(*) FILTER (
+    WHERE channel IS NULL
+    OR TRIM(channel) = ''
+) AS missing_values,
+	count(*) filter (where channel in ('Unknown')) as unknown_values_count 
+from  banking_transactions.transaction_level
+;
+
+
+select *
+from banking_transactions.transaction_level
+;
+
+
+select 
+	count(*) as total_rows,
+	count(distinct transaction_id) as unique_ids,
+	count(distinct channel) as unique_channels,
+	count(*) filter (where status in ('Posted')) as posted_count,
+	sum(signed_posted_amount_usd) filter (where status in ('Posted')) as net_flow 
+from  banking_transactions.transaction_level
