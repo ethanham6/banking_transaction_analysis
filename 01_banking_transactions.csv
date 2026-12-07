@@ -1,0 +1,1001 @@
+transaction_id,transaction_date,account_id,account_type,transaction_type,category,channel,amount_usd,status
+TXN00740,2025-08-22,ACC0038,Checking,Deposit,Cash Deposit,ACH,3258.68,Posted
+TXN00456,2025-07-04,ACC0064,Savings,Withdrawal,Cash Withdrawal,Branch,56.33,Posted
+TXN00810,2025-12-17,ACC0018,Checking,Purchase,Retail,Debit Card,135.58,Posted
+TXN00305,2025-09-03,ACC0057,Savings,Transfer In,Transfer,ACH,570.95,Posted
+TXN00092,2025-06-27,ACC0073,Savings,Transfer Out,Transfer,Online,1406.55,Posted
+TXN00667,2025-09-03,ACC0015,Checking,Purchase,Dining,Online,316.93,Posted
+TXN00946,2025-10-25,ACC0057,Savings,Deposit,Cash Deposit,ACH,233.37,Posted
+TXN00816,2025-09-02,ACC0011,Checking,Purchase,Transportation,Online,90.87,Posted
+TXN00245,2025-06-23,ACC0006,Checking,Purchase,Utilities,Online,424.26,Posted
+TXN00749,2025-06-02,ACC0033,Savings,Withdrawal,Cash Withdrawal,ATM,150.23,Posted
+TXN00229,2025-10-20,ACC0048,Checking,Purchase,Retail,Online,291.74,Posted
+TXN00125,2025-08-12,ACC0024,Savings,Fee,Service Fee,System,28.00,Posted
+TXN00969,2025-06-01,ACC0028,Savings,Deposit,Income,ACH,1273.37,Posted
+TXN00330,2025-02-05,ACC0070,Checking,Fee,Service Fee,System,21.33,Posted
+TXN00879,2025-04-17,ACC0050,Checking,Deposit,Cash Deposit,ATM,3118.38,Posted
+TXN00432,2025-05-21,ACC0039,Savings,Deposit,Cash Deposit,ACH,509.37,Posted
+TXN00170,2025-07-08,ACC0013,Checking,Fee,Service Fee,System,24.30,Posted
+TXN00912,2025-09-30,ACC0039,Savings,Withdrawal,Cash Withdrawal,Branch,173.13,Posted
+TXN00433,2025-11-29,ACC0048,Checking,Purchase,Retail,Debit Card,111.47,Posted
+TXN00692,2025-12-02,ACC0005,Checking,Purchase,Groceries,Online,3.18,Pending
+TXN00665,2025-11-26,ACC0030,Checking,Deposit,Income,ACH,1492.25,Posted
+TXN00016,2025-10-29,ACC0016,Checking,Purchase,Dining,Debit Card,366.01,Posted
+TXN00654,2025-10-24,ACC0004,Checking,Withdrawal,Cash Withdrawal,ATM,285.50,Posted
+TXN00375,2025-03-20,ACC0010,Checking,Deposit,Income,ATM,2012.29,Posted
+TXN00578,2025-06-01,ACC0059,Savings,Fee,Service Fee,System,12.81,Posted
+TXN00489,2025-10-27,ACC0061,Checking,Purchase,Groceries,Debit Card,155.54,Pending
+TXN00407,2025-12-11,ACC0059,Savings,Transfer In,Transfer,ACH,1860.70,Posted
+TXN00980,2025-09-30,ACC0069,Checking,Purchase,Retail,Debit Card,194.53,Posted
+TXN00742,2025-08-13,ACC0035,Savings,Deposit,Income,ACH,63.01,Posted
+TXN00718,2025-07-04,ACC0043,Checking,Purchase,Retail,Online,370.23,Posted
+TXN00965,2025-08-08,ACC0060,Checking,Purchase,Dining,Online,485.46,Posted
+TXN00723,2025-06-10,ACC0021,Checking,Purchase,Retail,Online,210.66,Posted
+TXN00583,2025-11-29,ACC0062,Checking,Withdrawal,Cash Withdrawal,ATM,542.26,Posted
+TXN00689,2025-07-25,ACC0050,Checking,Transfer Out,Transfer,ACH,1619.47,Posted
+TXN00303,2025-05-21,ACC0072,Savings,Transfer Out,Transfer,Mobile App,764.42,Posted
+TXN00394,2025-11-27,ACC0079,Savings,Deposit,Cash Deposit,Branch,3410.79,Posted
+TXN00185,2025-06-10,ACC0013,Checking,Purchase,Dining,Online,438.88,Posted
+TXN00250,2025-08-14,ACC0056,Savings,Transfer Out,Transfer,Mobile App,1023.56,Posted
+TXN00821,2025-07-21,ACC0049,Checking,Purchase,Transportation,Debit Card,403.75,Posted
+TXN00824,2025-06-05,ACC0038,Checking,Purchase,Utilities,Online,190.37,Posted
+TXN00363,2025-02-10,ACC0035,Savings,Transfer Out,Transfer,ACH,987.93,Pending
+TXN00171,2025-03-04,ACC0051,Savings,Deposit, income ,ATM,2404.02,Posted
+TXN00498,2025-10-15,ACC0041,Savings,Deposit,Income,ATM,3237.60,Posted
+TXN00356,2025-06-30,ACC0059,Savings,Deposit,Cash Deposit,ACH,907.43,Posted
+TXN00253,2025-06-06,ACC0042,Savings,Transfer In,Transfer,Online,1178.94,Posted
+TXN00333,2025-10-03,ACC0045,Checking,Deposit,Income,ACH,2080.75,Posted
+TXN00358,2025-07-31,ACC0007,Checking,Withdrawal,Cash Withdrawal,ATM,110.10,Posted
+TXN00374,2025-10-27,ACC0056,Savings,Deposit,Cash Deposit,ACH,3483.82,Posted
+TXN00871,2025-04-12,ACC0040,Checking,Purchase,Transportation,Debit Card,470.20,Posted
+TXN00962,2025-03-11,ACC0073,Savings,Deposit,Cash Deposit,Branch,602.53,Posted
+TXN00214,2025-08-25,ACC0077,Savings,Transfer In,Transfer,Mobile App,1531.29,Posted
+TXN00218,2025-07-18,ACC0048,Checking,Transfer Out,Transfer,ACH,1081.56,Posted
+TXN00891,2025-04-07,ACC0023,Savings,Withdrawal,Cash Withdrawal,Branch,384.00,Posted
+TXN00709,2025-03-03,ACC0023,Savings,Withdrawal,Cash Withdrawal,ATM,477.60,Posted
+TXN00118,2025-05-16,ACC0010,Checking,Purchase,Dining,Online,412.63,Posted
+TXN00546,2025-09-04,ACC0039,Savings,Transfer In,Transfer,ACH,177.34,Posted
+TXN00828,2025-12-21,ACC0012,Checking,Purchase,Dining,Debit Card,428.05,Posted
+TXN00279,2025-09-21,ACC0017,Savings,Transfer Out,Transfer,Mobile App,1482.33,Posted
+TXN00036,2025-05-16,ACC0036,Checking,Deposit,Income,ACH,714.45,Posted
+TXN00156,2025-06-30,ACC0030,Checking,Purchase,Transportation,Online,146.52,Posted
+TXN00225,2025-09-27,ACC0070,Checking,Transfer In,Transfer,ACH,108.95,Posted
+TXN00722,2025-10-20,ACC0054,Savings,Transfer In,Transfer,Online,1071.08,Posted
+TXN00288,2025-03-02,ACC0080,Savings,Transfer In,Transfer,Mobile App,347.28,Pending
+TXN00635,2025-04-02,ACC0012,Checking,Deposit,Income,Branch,1340.72,Posted
+TXN00819,2025-02-03,ACC0026,Checking,Withdrawal,Cash Withdrawal,Branch,136.04,Posted
+TXN00181,2025-02-03,ACC0042,Savings,Transfer In,Transfer,Mobile App,340.80,Posted
+TXN00065,2025-04-26,ACC0065,Savings,Transfer In,Transfer,Online,532.00,Posted
+TXN00098,2025-06-16,ACC0004,Checking,Purchase,Retail,Online,122.17,Posted
+TXN00712,2025-04-18,ACC0024,Savings,Withdrawal,Cash Withdrawal,Branch,294.65,Posted
+TXN00791,2025-08-05,ACC0015,Checking,Purchase,Retail,Online,242.38,Posted
+TXN00046,2025-04-18,ACC0046,Checking,Transfer In,Transfer,Mobile App,1797.99,Posted
+TXN00544,2025-08-24,ACC0049,Checking,Transfer In,Transfer,ACH,670.59,Posted
+TXN00398,2025-06-25,ACC0019,Savings,Deposit,Cash Deposit,Branch,2407.25,Posted
+TXN00317,2025-04-05,ACC0052,Savings,Transfer In,Transfer,Online,378.60,Posted
+TXN00899,2025-09-27,ACC0019,Savings,Transfer Out,Transfer,ACH,1977.60,Posted
+TXN00196,2025-01-26,ACC0021,Checking,Withdrawal,Cash Withdrawal,Branch,461.69,Posted
+TXN00611,2025-12-08,ACC0062,Checking,Purchase,Transportation,Online,468.38,Posted
+TXN00144,2025-12-12,ACC0011,Checking,Transfer In,Transfer,ACH,1408.85,Posted
+TXN00901,2025-06-25,ACC0079,Savings,Deposit,Cash Deposit,Branch,2825.11,Posted
+TXN00313,2025-11-25,ACC0037,Savings,Withdrawal,Cash Withdrawal,Branch,376.05,Posted
+TXN00658,2025-04-02,ACC0018,Checking,Purchase,Dining,Online,374.16,Pending
+TXN00403,2025-04-12,ACC0004,Checking,Withdrawal,Cash Withdrawal,ATM,314.63,Posted
+TXN00501,2025-11-10,ACC0078,Checking,Purchase,Groceries,Online,147.76,Posted
+TXN00649,2025-03-20,ACC0040,Checking,Purchase,Retail,Online,373.64,Posted
+TXN00231,2025-07-10,ACC0007,Checking,Purchase,Transportation,Debit Card,366.42,Posted
+TXN00966,2025-10-30,ACC0056,Savings,Transfer In,Transfer,Mobile App,400.51,Posted
+TXN00390,2025-07-29,ACC0009,Savings,Transfer Out,Transfer,Online,1774.17,Posted
+TXN00243,2025-05-10,ACC0050,Checking,Fee,Service Fee,System,32.61,Posted
+TXN00002,2025-10-03,ACC0002,Checking,Withdrawal,Cash Withdrawal,Branch,192.19,Posted
+TXN00772,2025-11-04,ACC0021,Checking,Purchase,Retail,Online,293.33,Posted
+TXN00686,2025-09-18,ACC0021,Checking,Deposit,Income,ACH,2120.09,Posted
+TXN00348,2025-10-14,ACC0076,Checking,Purchase,Retail,Online,145.22,Posted
+TXN00609,2025-05-29,ACC0027,Checking,Purchase,Dining,Debit Card,452.97,Posted
+TXN00522,2025-08-05,ACC0025,Savings,Deposit,Cash Deposit,ACH,430.87,Declined
+TXN00397,2025-06-01,ACC0004,Checking,Purchase,Groceries,Debit Card,275.61,Posted
+TXN00032,2025-11-14,ACC0032,Checking,Purchase,Transportation,Online,56.72,Posted
+TXN00558,2025-04-03,ACC0041,Savings,Transfer Out,Transfer,Mobile App,221.84,Posted
+TXN00717,2025-05-11,ACC0008,Checking,Deposit,Income,Branch,2518.43,Posted
+TXN00520,2025-02-10,ACC0031,Savings,Withdrawal,Cash Withdrawal,ATM,278.73,Posted
+TXN00549,2025-01-14,ACC0041,Savings,Transfer In,Transfer,Mobile App,1728.09,Posted
+TXN00038,2025-12-01,ACC0038,Checking,Fee,Service Fee,System,23.66,Posted
+TXN00748,2025-06-09,ACC0061,Checking,Purchase,Groceries,Debit Card,214.72,Posted
+TXN00769,2025-09-27,ACC0050,Checking,Deposit,Income,ATM,3463.92,Posted
+TXN00761,2025-04-08,ACC0069,Checking,Withdrawal,Cash Withdrawal,Branch,363.45,Posted
+TXN00640,2025-03-11,ACC0021,Checking,Purchase,Transportation,Online,492.39,Posted
+TXN00927,2025-02-07,ACC0034,Savings,Deposit,Cash Deposit,Branch,389.16,Posted
+TXN00678,2025-12-23,ACC0045,Checking,Purchase,Dining,Online,380.56,Posted
+TXN00926,2025-08-09,ACC0019,Savings,Transfer In,Transfer,Mobile App,582.48,Posted
+TXN00479,2025-04-24,ACC0002,Checking,Deposit,Cash Deposit,Branch,705.32,Posted
+TXN00094,2025-08-24,ACC0047,Savings,Transfer In,Transfer,ACH,1864.16,Posted
+TXN00599,2025-07-11,ACC0038,Checking,Purchase,Dining,Online,463.12,Posted
+TXN00792,2025-06-06,ACC0077,Savings,Transfer In,Transfer,ACH,453.69,Declined
+TXN00263,2025-12-30,ACC0041,Savings,Transfer In,Transfer,Mobile App,180.23,Posted
+TXN00595,2025-01-01,ACC0005,Checking,Purchase,Transportation,Online,62.56,Posted
+TXN00027,2025-08-21,ACC0027,Checking,Transfer Out,Transfer,Online,757.76,Posted
+TXN00142,2025-08-22,ACC0057,Savings,Deposit,Cash Deposit,ATM,100.46,Posted
+TXN00056,2025-09-19,ACC0056,Savings,Transfer In,Transfer,Mobile App,313.15,Posted
+TXN00547,2025-05-14,ACC0042,Savings,Transfer Out,Transfer,Online,1729.97,Posted
+TXN00858,2025-06-04,ACC0039,Savings,Deposit,Income,ACH,937.57,Posted
+TXN00499,2025-07-13,ACC0076,Checking,Withdrawal,Cash Withdrawal,ATM,221.07,Posted
+TXN00419,2025-10-29,ACC0027,Checking,Withdrawal,Cash Withdrawal,ATM,471.63,Posted
+TXN00541,2025-05-18,ACC0029,Checking,Purchase,Groceries,Debit Card,430.02,Posted
+TXN00814,2025-04-05,ACC0025,Savings,Deposit,Cash Deposit,ATM,157.35,Posted
+TXN00528,2025-10-20,ACC0050,Checking,Purchase,Dining,Online,402.08,Posted
+TXN00763,2025-01-17,ACC0017,Savings,Deposit,Income,ACH,1079.47,Posted
+TXN00581,2025-11-15,ACC0046,Checking,Transfer In,Transfer,Mobile App,713.35,Posted
+TXN00943,2025-12-14,ACC0026,Checking,Purchase,Transportation,Debit Card,266.46,Posted
+TXN00556,2025-12-15,ACC0025,Savings,Transfer In,Transfer,Online,1010.52,Posted
+TXN00053,2025-10-02,ACC0053,Savings,Fee,Service Fee,System,15.56,Posted
+TXN00359,2025-09-16,ACC0020,Savings,Deposit,Cash Deposit,ATM,2410.80,Posted
+TXN00427,2025-02-17,ACC0075,Checking,Deposit,Cash Deposit,ACH,2423.59,Posted
+TXN00409,2025-11-02,ACC0066,Savings,Withdrawal,Cash Withdrawal,ATM,110.35,Posted
+TXN00198,2025-05-26,ACC0045,Checking,Purchase,Utilities,Online,447.47,Posted
+TXN00668,2025-03-07,ACC0003,Savings,Deposit,Income,ATM,3026.72,Posted
+TXN00004,2025-03-23,ACC0004,Checking,Deposit,Cash Deposit,Branch,2233.33,Posted
+TXN00417,2025-08-06,ACC0057,Savings,Transfer In,Transfer,Mobile App,278.47,Posted
+TXN00145,2025-01-19,ACC0063,Checking,Transfer In,Transfer,Online,1628.63,Posted
+TXN00523,2025-05-13,ACC0019,Savings,Transfer Out,Transfer,Online,848.20,Posted
+TXN00149,2025-11-09,ACC0022,Checking,Deposit,Income,Branch,2025.63,Posted
+TXN00431,2025-08-08,ACC0059,Savings,Deposit,Income,ATM,1080.73,Declined
+TXN00529,2025-11-08,ACC0052,Savings,Deposit,Cash Deposit,ATM,2126.16,Posted
+TXN00685,2025-12-04,ACC0051,Savings,Transfer Out,Transfer,ACH,322.17,Posted
+TXN00483,2025-04-20,ACC0055,Checking,Deposit,Cash Deposit,ACH,1001.21,Posted
+TXN00940,2025-11-13,ACC0003,Savings,Withdrawal,Cash Withdrawal,ATM,50.01,Posted
+TXN00850,2025-06-20,ACC0001,Checking,Deposit,Income,ACH,1809.71,Posted
+TXN00701,2025-02-17,ACC0034,Savings,Deposit,Cash Deposit,ACH,2111.54,Posted
+TXN00886,2025-12-14,ACC0073,Savings,Transfer Out,Transfer,ACH,808.35,Posted
+TXN00632,2025-10-03,ACC0022,Checking,Transfer Out,Transfer,Online,1407.76,Posted
+TXN00023,2025-04-04,ACC0023,Savings,Deposit,Income,Branch,1480.37,Posted
+TXN00535,2025-07-26,ACC0040,Checking,Purchase,Transportation,Debit Card,91.89,Posted
+TXN00271,2025-12-30,ACC0021,Checking,Purchase,Transportation,Online,150.76,Posted
+TXN00413,2025-07-29,ACC0065,Savings,Transfer In,Transfer,Mobile App,1804.89,Posted
+TXN00006,2025-02-28,ACC0006,Checking,Purchase,Retail,Online,449.76,Posted
+TXN00477,2025-05-14,ACC0007,Checking,Purchase,Utilities,Online,116.94,Posted
+TXN00350,2025-07-23,ACC0078,Checking,Purchase,Retail,Online,159.84,Posted
+TXN00795,2025-02-26,ACC0044,Checking,Purchase,Groceries,Online,202.96,Posted
+TXN00884,2025-12-05,ACC0001,Checking,Withdrawal,Cash Withdrawal,Branch,117.79,Posted
+TXN00444,2025-09-18,ACC0027,Checking,Purchase,Retail,Debit Card,126.63,Posted
+TXN00982,2025-05-22,ACC0010,Checking,Deposit,Cash Deposit,ACH,607.33,Posted
+TXN00107,2025-04-02,ACC0038,Checking,Deposit,Income,Branch,1604.75,Posted
+TXN00796,2025-04-19,ACC0027,Checking,Withdrawal,Cash Withdrawal,Branch,153.56,Posted
+TXN00804,2025-07-21,ACC0040,Checking,Purchase,Retail,Online,490.84,Posted
+TXN00073,2025-11-23,ACC0073,Savings,Transfer Out,Transfer,ACH,736.95,Posted
+TXN00800,2025-12-06,ACC0050,Checking,Purchase,Groceries,Debit Card,435.60,Posted
+TXN00947,2025-02-11,ACC0003,Savings,Transfer Out,Transfer,ACH,26.64,Posted
+TXN00799,2025-11-13,ACC0026,Checking,Withdrawal,Cash Withdrawal,ATM,197.78,Posted
+TXN00869,2025-12-12,ACC0004,Checking,Purchase,Groceries,Debit Card,36.06,Posted
+TXN00797,2025-03-14,ACC0080,Savings,Transfer In,Transfer,Mobile App,1832.08,Posted
+TXN00262,2025-02-07,ACC0016,Checking,Deposit,Cash Deposit,ACH,2390.00,Posted
+TXN00421,2025-03-28,ACC0036,Checking,Purchase,Retail,Online,215.10,Pending
+TXN00625,2025-09-16,ACC0067,Checking,Deposit,Cash Deposit,ACH,855.56,Posted
+TXN00486,2025-10-06,ACC0068,Savings,Deposit,Cash Deposit,Branch,122.39,Declined
+TXN00314,2025-02-27,ACC0035,Savings,Deposit,Cash Deposit,ATM,1753.73,Posted
+TXN00859,2025-01-13,ACC0012,Checking,Purchase,Dining,Debit Card,319.31,Posted
+TXN00476,2025-12-31,ACC0042,Savings,Deposit,Cash Deposit,ATM,1321.38,Pending
+TXN00450,2025-04-15,ACC0040,Checking,Deposit,Cash Deposit,ATM,834.62,Posted
+TXN00064,2025-12-06,ACC0064,Savings,Deposit,Income,ACH,3338.43,Posted
+TXN00041,2025-05-16,ACC0041,Savings,Transfer In,Transfer,Online,1334.89,Posted
+TXN00591,2025-06-14,ACC0010,Checking,Withdrawal,Cash Withdrawal,ATM,177.87,Posted
+TXN00369,2025-04-17,ACC0041,Savings,Deposit,Cash Deposit,ACH,3097.75,Posted
+TXN00752,2025-02-15,ACC0077,Savings,Deposit,Income,ATM,1324.02,Posted
+TXN00721,2025-08-26,ACC0049,Checking,Purchase,Dining,Online,416.99,Pending
+TXN00562,2025-06-14,ACC0048,Checking,Transfer Out,Transfer,Online,1994.03,Posted
+TXN00424,2025-12-13,ACC0042,Savings,Transfer Out,Transfer,ACH,1039.44,Posted
+TXN00978,2025-05-17,ACC0029,Checking,Purchase,Retail,Debit Card,333.01,Posted
+TXN00815,2025-11-02,ACC0073,Savings,Transfer In,Transfer,Mobile App,618.65,Posted
+TXN00001,2025-11-26,ACC0001,Checking,Transfer In,Transfer,Online,1212.85,Posted
+TXN00903,2025-12-22,ACC0038,Checking,Deposit,Cash Deposit,ACH,3153.33,Posted
+TXN00762,2025-06-14,ACC0042,Savings,Withdrawal,Cash Withdrawal,Unknown,92.39,Posted
+TXN00254,2025-01-22,ACC0057,Savings,Deposit,Cash Deposit,Branch,1868.42,Posted
+TXN00452,2025-11-08,ACC0015,Checking,Purchase,Dining,Debit Card,39.06,Posted
+TXN00979,2025-08-20,ACC0009,Savings,Deposit,Income,Branch,2569.22,Posted
+TXN00463,2025-10-16,ACC0048,Checking,Deposit,Income,Branch,1613.36,Posted
+TXN00892,2025-12-10,ACC0020,Savings,Deposit,Income,ATM,678.23,Posted
+TXN00521,2025-08-18,ACC0016,Checking,Transfer Out,Transfer,Online,463.19,Pending
+TXN00008,2025-09-17,ACC0008,Checking,Withdrawal,Cash Withdrawal,ATM,89.73,Posted
+TXN00606,2025-11-08,ACC0050,Checking,Purchase,Retail,Online,456.84,Posted
+TXN00753,2025-11-17,ACC0080,Savings,Deposit,Income,ATM,334.84,Posted
+TXN00084,2025-06-17,ACC0007,Checking,Purchase,Retail,Online,141.71,Posted
+TXN00971,2025-03-12,ACC0059,Savings,Withdrawal,Cash Withdrawal,Branch,592.91,Posted
+TXN00845,2025-11-16,ACC0034,Savings,Transfer In,Transfer,ACH,937.60,Posted
+TXN00906,2025-05-21,ACC0017,Savings,Transfer In,Transfer,ACH,683.59,Posted
+TXN00402,2025-11-19,ACC0030,Checking,Withdrawal,Cash Withdrawal,Branch,140.88,Posted
+TXN00739,2025-07-31,ACC0069,Checking,Withdrawal,Cash Withdrawal,ATM,143.20,Posted
+TXN00384,2025-07-22,ACC0018,Checking,Purchase,Utilities,Online,220.72,Posted
+TXN00017,2025-11-20,ACC0017,Savings,Deposit,Income,Branch,328.66,Posted
+TXN00261,2025-05-27,ACC0028,Savings,Fee,Service Fee,System,30.42,Posted
+TXN00693,2025-07-22,ACC0052,Savings,Deposit,Income,ATM,2145.73,Posted
+TXN00893,2025-09-07,ACC0003,Savings,Deposit,Income,ACH,3469.43,Posted
+TXN00247,2025-04-13,ACC0038,Checking,Deposit,Cash Deposit,ATM,239.70,Posted
+TXN00989,2025-03-24,ACC0022,Checking,Purchase,Dining,Debit Card,469.49,Posted
+TXN00757,2025-06-28,ACC0073,Savings,Deposit,Cash Deposit,ATM,1717.01,Posted
+TXN00109,2025-01-07,ACC0063,Checking,Deposit,Cash Deposit,Branch,3029.74,Posted
+TXN00624,2025-02-07,ACC0074,Savings,Transfer In,Transfer,Online,1865.14,Posted
+TXN00440,2025-03-19,ACC0028,Savings,Transfer In,Transfer,Online,1089.27,Posted
+TXN00448,2025-01-31,ACC0034,Savings,Deposit,Cash Deposit,,2106.53,Posted
+TXN00267,2025-07-23,ACC0012,Checking,Deposit,Cash Deposit,ATM,2529.58,Posted
+TXN00921,2025-11-06,ACC0016,Checking,Deposit,Income,ACH,701.08,Posted
+TXN00338,2025-10-04,ACC0052,Savings,Withdrawal,Cash Withdrawal,ATM,162.38,Posted
+TXN00677,2025-12-24,ACC0048,Checking,Transfer In,Transfer,Mobile App,1398.88,Posted
+TXN00242,2025-09-17,ACC0068,Savings,Transfer In,Transfer,Online,1462.67,Posted
+TXN00021,2025-01-28,ACC0021,Checking,Purchase,Groceries,Debit Card,444.29,Posted
+TXN00532,2025-08-15,ACC0039,Savings,Fee,Service Fee,System,33.70,Posted
+TXN00071,2025-08-15,ACC0071,Checking,Transfer Out,Transfer,ACH,1616.03,Posted
+TXN00009,2025-03-24,ACC0009,Savings,Deposit,Income,ATM,2847.89,Pending
+TXN00203,2025-07-27,ACC0074,Savings,Withdrawal,Cash Withdrawal,ATM,484.97,Posted
+TXN00485,2025-02-14,ACC0071,Checking,Purchase,Utilities,Debit Card,186.35,Posted
+TXN00681,2025-06-11,ACC0027,Checking,Purchase,Dining,Online,270.94,Posted
+TXN00833,2025-03-09,ACC0024,Savings,Deposit,Cash Deposit,ACH,1083.52,Posted
+TXN00388,2025-04-13,ACC0015,Checking,Transfer Out,Transfer,ACH,1562.48,Declined
+TXN00283,2025-07-21,ACC0003,Savings,Deposit,Income,ACH,2669.98,Posted
+TXN00554,2025-04-25,ACC0012,Checking,Deposit,Cash Deposit,Branch,1630.01,Posted
+TXN00162,2025-07-22,ACC0047,Savings,Deposit,Income,Branch,92.97,Posted
+TXN00530,2025-09-01,ACC0031,Savings,Deposit,Income,Branch,1428.15,Posted
+TXN00636,2025-11-19,ACC0053,Savings,Withdrawal,Cash Withdrawal,Branch,285.05,Posted
+TXN00731,2025-03-11,ACC0035,Savings,Transfer In,Transfer,ACH,1838.77,Posted
+TXN00951,2025-06-04,ACC0012,Checking,Purchase,Transportation,Debit Card,230.96,Posted
+TXN00054,2025-05-14,ACC0054,Savings,Transfer Out,Transfer,Online,478.10,Posted
+TXN00341,2025-10-30,ACC0036,Checking,Deposit,Cash Deposit,ATM,938.20,Posted
+TXN00391,2025-08-05,ACC0033,Savings,Transfer In,Transfer,ACH,998.25,Posted
+TXN00459,2025-01-19,ACC0020,Savings,Deposit,Cash Deposit,ACH,2918.60,Posted
+TXN00464,2025-09-10,ACC0048,Checking,Purchase,Transportation,Debit Card,131.07,Posted
+TXN00673,2025-11-02,ACC0044,Checking,Transfer Out,Transfer,Mobile App,1558.21,Posted
+TXN00968,2025-05-04,ACC0013,Checking,Purchase,Groceries,Online,57.45,Posted
+TXN00829,2025-08-19,ACC0012,Checking,Deposit,Cash Deposit,ATM,3344.36,Posted
+TXN00066,2025-11-09,ACC0066,Savings,Fee,Service Fee,System,33.47,Posted
+TXN00235,2025-02-20,ACC0029,Checking,Deposit,Income,ACH,3427.66,Posted
+TXN00634,2025-03-20,ACC0010,Checking,Withdrawal,Cash Withdrawal,ATM,35.56,Posted
+TXN00101,2025-11-27,ACC0031,Savings,Transfer In,Transfer,Online,1876.05,Posted
+TXN00246,2025-02-02,ACC0024,Savings,Transfer Out,Transfer,Online,1887.06,Posted
+TXN00653,2025-11-17,ACC0069,Checking,Deposit,Income,ATM,420.88,Posted
+TXN00866,2025-11-15,ACC0036,Checking,Deposit,Income,ATM,2954.05,Posted
+TXN00100,2025-02-13,ACC0067,Checking,Transfer Out,Transfer,ACH,642.70,Posted
+TXN00114,2025-10-29,ACC0057,Savings,Deposit,Income,ATM,2268.30,Posted
+TXN00907,2025-03-19,ACC0023,Savings,Transfer Out,Transfer,Mobile App,1737.93,Posted
+TXN00509,2025-11-11,ACC0044,Checking,Purchase,Utilities,Debit Card,319.36,Posted
+TXN00861,2025-03-09,ACC0067,Checking,Purchase,Utilities,Online,137.47,Posted
+TXN00300,2025-06-25,ACC0059,Savings,Transfer Out,Transfer,ACH,1442.02,Posted
+TXN00818,2025-01-08,ACC0029,Checking,Deposit,Income,ATM,1434.83,Pending
+TXN00669,2025-10-21,ACC0066,Savings,Deposit,Cash Deposit,ACH,789.99,Posted
+TXN00130,2025-04-15,ACC0057,Savings,Transfer Out,Transfer,Mobile App,710.07,Posted
+TXN00343,2025-06-03,ACC0054,Savings,Withdrawal,Cash Withdrawal,ATM,266.71,Posted
+TXN00569,2025-01-25,ACC0080,Savings,Deposit,Income,ACH,3490.62,Posted
+TXN00918,2025-02-20,ACC0009,Savings,Deposit,Cash Deposit,Branch,2773.89,Posted
+TXN00319,2025-01-06,ACC0075,Checking,Purchase,Dining,Debit Card,174.41,Posted
+TXN00865,2025-08-14,ACC0036,Checking,Purchase,Dining,Debit Card,442.82,Posted
+TXN00189,2025-10-23,ACC0040,Checking,Purchase,Utilities,Debit Card,335.53,Posted
+TXN00601,2025-07-21,ACC0016,Checking,Transfer Out,Transfer,ACH,575.15,Posted
+TXN00803,2025-10-15,ACC0065,Savings,Transfer Out,Transfer,ACH,1877.69,Posted
+TXN00075,2025-10-04,ACC0075,Checking,Purchase,Dining,Online,55.80,Posted
+TXN00789,2025-07-22,ACC0072,Savings,Deposit,Income,ACH,3439.66,Posted
+TXN00920,2025-12-03,ACC0008,Checking,Transfer Out,Transfer,ACH,578.39,Pending
+TXN00948,2025-08-02,ACC0076,Checking,Transfer In,Transfer,ACH,1827.97,Posted
+TXN00639,2025-08-13,ACC0037,Savings,Transfer Out,Transfer,Mobile App,1009.85,Posted
+TXN00460,2025-06-13,ACC0042,Savings,Deposit,Cash Deposit,ACH,1442.17,Posted
+TXN00306,2025-11-12,ACC0035,Savings,Deposit,Income,ATM,3096.68,Posted
+TXN00192,2025-05-20,ACC0035,Savings,Deposit,Cash Deposit,ACH,1639.96,Posted
+TXN00274,2025-01-15,ACC0006,Checking,Withdrawal,Cash Withdrawal,ATM,73.23,Posted
+TXN00252,2025-04-03,ACC0056,Savings,Transfer In,Transfer,Online,1439.92,Posted
+TXN00318,2025-08-17,ACC0034,Savings,Withdrawal,Cash Withdrawal,Branch,513.98,posted
+TXN00131,2025-11-19,ACC0063,Checking,Deposit,Income,Branch,3212.24,Posted
+TXN00210,2025-11-16,ACC0073,Savings,Transfer In,Transfer,Online,857.27,Posted
+TXN00985,2025-04-29,ACC0009,Savings,Deposit,Cash Deposit,ATM,2744.30,Posted
+TXN00902,2025-10-21,ACC0066,Savings,Transfer Out,Transfer,Mobile App,1933.65,Posted
+TXN00378,2025-07-28,ACC0072,Savings,Transfer In,Transfer,ACH,280.77,Posted
+TXN00932,2025-11-20,ACC0039,Savings,Withdrawal,Cash Withdrawal,ATM,444.06,Posted
+TXN00572,2025-03-12,ACC0080,Savings,Transfer In,Transfer,ACH,1107.92,Posted
+TXN00074,2025-08-14,ACC0074,Savings,Deposit,Income,Branch,426.23,Posted
+TXN00112,2025-06-05,ACC0020,Savings,Transfer Out,Transfer,ACH,233.29,Declined
+TXN00490,2025-01-29,ACC0031,Savings,Deposit,Cash Deposit,Branch,1170.34,Posted
+TXN00307,2025-04-30,ACC0068,Savings,Deposit,Cash Deposit,ATM,295.20,Posted
+TXN00560,2025-02-15,ACC0021,Checking,Purchase,Utilities,Online,87.80,Posted
+TXN00537,2025-05-21,ACC0047,Savings,Transfer In,Transfer,ACH,975.61,Posted
+TXN00936,2025-10-31,ACC0004,Checking,Purchase,Groceries,Online,159.29,Posted
+TXN00841,2025-02-04,ACC0048,Checking,Transfer In,Transfer,Mobile App,1998.21,Posted
+TXN00780,2025-09-05,ACC0010,Checking,Purchase,Transportation,Debit Card,116.31,Posted
+TXN00877,2025-11-29,ACC0014,Checking,Purchase,Transportation,Online,49.48,Posted
+TXN00434,2025-12-27,ACC0055,Checking,Purchase,Utilities,Debit Card,65.37,Posted
+TXN00827,2025-01-13,ACC0053,Savings,Deposit,Income,Branch,957.83,Posted
+TXN00864,2025-11-24,ACC0074,Savings,Transfer Out,Transfer,Mobile App,560.09,Posted
+TXN00622,2025-05-11,ACC0021,Checking,Purchase,Dining,Debit Card,6.69,Posted
+TXN00367,2025-04-28,ACC0068,Savings,Transfer Out,Transfer,Mobile App,564.21,Posted
+TXN00062,2025-10-24,ACC0062,Checking,Deposit,Cash Deposit,Branch,3200.65,Posted
+TXN00579,2025-01-21,ACC0013,Checking,Withdrawal,Cash Withdrawal,Branch,578.52,Posted
+TXN00458,2025-01-07,ACC0066,Savings,Deposit,Cash Deposit,Branch,1302.15,Posted
+TXN00585,2025-07-03,ACC0079,Savings,Deposit,Income,Branch,3225.27,Posted
+TXN00345,2025-03-10,ACC0054,Savings,Transfer In,Transfer,Mobile App,1028.21,Posted
+TXN00619,2025-04-11,ACC0070,Checking,Withdrawal,Cash Withdrawal,Branch,528.65,Posted
+TXN00945,2025-08-01,ACC0016,Checking,Purchase,Transportation,Debit Card,113.13,Posted
+TXN00514,2025-03-29,ACC0013,Checking,Deposit,Income,Branch,3365.95,Posted
+TXN00589,2025-12-13,ACC0062,Checking,Purchase,Transportation,Debit Card,423.35,Posted
+TXN00209,2025-11-18,ACC0010,Checking,Deposit,Cash Deposit,ATM,2610.59,Posted
+TXN00355,2025-12-17,ACC0071,Checking,Purchase,Utilities,Online,224.22,Posted
+TXN00895,2025-09-18,ACC0080,Savings,Deposit,Cash Deposit,Branch,2243.63,Posted
+TXN00700,2025-04-28,ACC0029,Checking,Purchase,Retail,Debit Card,209.91,Posted
+TXN00942,2025-02-24,ACC0009,Savings,Transfer Out,Transfer,Online,309.31,Posted
+TXN00043,2025-03-24,ACC0043,Checking,Transfer Out,Transfer,ACH,1953.09,Posted
+TXN00495,2025-06-15,ACC0044,Checking,Purchase,Transportation,Debit Card,42.03,Posted
+TXN00465,2025-07-29,ACC0020,Savings,Deposit,Cash Deposit,ATM,145.35,Posted
+TXN00566,2025-09-08,ACC0018,Checking,Purchase,Dining,Online,238.43,Posted
+TXN00022,2025-06-23,ACC0022,Checking,Purchase,Dining,Online,74.61,Posted
+TXN00900,2025-11-09,ACC0011,Checking,Purchase,Groceries,Online,60.96,Posted
+TXN00282,2025-09-21,ACC0021,Checking,Purchase,Retail,Online,308.93,Posted
+TXN00741,2025-01-26,ACC0042,Savings,Deposit,Income,Branch,2824.78,Posted
+TXN00133,2025-03-20,ACC0016,Checking,Purchase,Retail,Online,329.61,Posted
+TXN00993,2025-03-16,ACC0052,Savings,Transfer Out,Transfer,Online,1210.72,Posted
+TXN00637,2025-11-25,ACC0016,Checking,Purchase,Transportation,Debit Card,475.04,Posted
+TXN00770,2025-02-24,ACC0072,Savings,Withdrawal,Cash Withdrawal,Branch,522.19,Posted
+TXN00082,2025-11-15,ACC0060,Checking,Transfer Out,Transfer,ACH,1410.17,Posted
+TXN00699,2025-09-04,ACC0076,Checking,Transfer In,Transfer,ACH,314.79,Posted
+TXN00666,2025-03-02,ACC0047,Savings,Transfer In,Transfer,ACH,1743.05,Posted
+TXN00671,2025-08-30,ACC0028,Savings,Withdrawal,Cash Withdrawal,Branch,588.39,Posted
+TXN00754,2025-03-06,ACC0069,Checking,Withdrawal,Cash Withdrawal,Branch,339.71,Posted
+TXN00287,2025-07-17,ACC0071,Checking,Purchase,Transportation,Online,333.46,Posted
+TXN00249,2025-01-25,ACC0025,Savings,Deposit,Income,Branch,3457.92,Posted
+TXN00238,2025-02-26,ACC0078,Checking,Purchase,Groceries,Debit Card,191.81,Posted
+TXN00765,2025-11-07,ACC0007,Checking,Purchase,Dining,Online,473.44,Posted
+TXN00838,2025-06-02,ACC0074,Savings,Transfer Out,Transfer,Online,877.98,Posted
+TXN00672,2025-10-26,ACC0077,Savings,Deposit,Cash Deposit,ACH,973.59,Posted
+TXN00563,2025-05-08,ACC0001,Checking,Purchase,Retail,Online,151.28,Posted
+TXN00077,2025-08-01,ACC0077,Savings,Transfer In,Transfer,Mobile App,173.22,Posted
+TXN00735,2025-01-05,ACC0037,Savings,Withdrawal,Cash Withdrawal,Branch,470.73,Posted
+TXN00759,2025-11-23,ACC0047,Savings,Withdrawal,Cash Withdrawal,ATM,351.58,Posted
+TXN00208,2025-03-16,ACC0019,Savings,Deposit,Income,ATM,1362.01,Posted
+TXN00066,2025-11-09,ACC0066,Savings,Fee,Service Fee,System,33.47,Posted
+TXN00863,2025-02-22,ACC0060,Checking,Transfer In,Transfer,Online,1374.66,Posted
+TXN00680,2025-01-04,ACC0025,Savings,Deposit,Income,Branch,3050.31,Posted
+TXN00083,2025-02-12,ACC0073,Savings,Transfer In,Transfer,Online,1694.92,Posted
+TXN00790,2025-08-09,ACC0010,Checking,Purchase,Transportation,Debit Card,214.95,Posted
+TXN00607,2025-08-20,ACC0044,Checking,Transfer Out,Transfer,ACH,359.62,Posted
+TXN00890,2025-07-27,ACC0041,Savings,Transfer In,Transfer,ACH,1010.24,Posted
+TXN00212,2025-02-07,ACC0008,Checking,Purchase,Groceries,Debit Card,206.42,Posted
+TXN00659,2025-09-07,ACC0046,Checking,Deposit,Cash Deposit,ACH,1235.03,Posted
+TXN00325,2025-04-14,ACC0071,Checking,Transfer Out,Transfer,Mobile App,1511.30,Posted
+TXN00550,2025-01-19,ACC0054,Savings,Withdrawal,Cash Withdrawal,Branch,402.09,Posted
+TXN00164,2025-11-14,ACC0030,Checking,Purchase,Transportation,Debit Card,370.92,Posted
+TXN00586,2025-07-30,ACC0063,Checking,Deposit,Cash Deposit,ATM,2330.47,Posted
+TXN00840,2025-07-04,ACC0059,Savings,Transfer Out,Transfer,Mobile App,103.95,Posted
+TXN00400,2025-06-25,ACC0015,Checking,Deposit,Income,ATM,3417.22,Posted
+TXN00737,2025-10-15,ACC0025,Savings,Withdrawal,Cash Withdrawal,Branch,306.46,Posted
+TXN00078,2025-10-27,ACC0078,Checking,Transfer Out,Transfer,Mobile App,1833.27,Posted
+TXN00124,2025-03-31,ACC0035,Savings,Transfer In,Transfer,Mobile App,1243.38,Posted
+TXN00076,2025-12-28,ACC0076,Checking,Purchase,Utilities,Online,143.21,Posted
+TXN00576,2025-02-15,ACC0001,Checking,Deposit,Cash Deposit,ACH,598.97,Posted
+TXN00437,2025-02-22,ACC0050,Checking,Deposit,Cash Deposit,ACH,561.07,Posted
+TXN00631,2025-11-30,ACC0006,Checking,Purchase,Groceries,Debit Card,129.16,Posted
+TXN00553,2025-10-14,ACC0034,Savings,Transfer In,Transfer,ACH,489.90,Pending
+TXN00574,2025-07-03,ACC0067,Checking,Transfer Out,Transfer,Online,1854.01,Posted
+TXN00610,2025-11-23,ACC0065,Savings,Transfer In,Transfer,ACH,855.10,Posted
+TXN00290,2025-01-20,ACC0065,Savings,Deposit,Cash Deposit,ATM,738.46,Posted
+TXN00857,2025-02-14,ACC0005,Checking,Purchase,Retail,Online,328.74,Posted
+TXN00621,2025-01-21,ACC0066,Savings,Deposit,Cash Deposit,ACH,2266.61,Posted
+TXN00273,2025-10-31,ACC0065,Savings,Transfer In,Transfer,ACH,1532.12,Posted
+TXN00327,2025-01-29,ACC0066,Savings,Withdrawal,Cash Withdrawal,Branch,317.16,Posted
+TXN00534,2025-07-11,ACC0063,Checking,Withdrawal,Cash Withdrawal,ATM,558.06,Posted
+TXN00240,2025-03-15,ACC0066,Savings,Transfer In,Transfer,Online,773.55,Posted
+TXN00494,2025-09-27,ACC0078,Checking,Deposit,Income,ACH,2526.03,Posted
+TXN00429,2025-03-08,ACC0044,Checking,Purchase,Retail,Debit Card,374.02,Posted
+TXN00256,2025-12-14,ACC0019,Savings,Transfer Out,Transfer,Online,1158.64,Posted
+TXN00638,2025-09-15,ACC0010,Checking,Purchase,Retail,Debit Card,72.55,Posted
+TXN00096,2025-10-31,ACC0056,Savings,Transfer Out,Transfer,Online,713.58,Posted
+TXN00835,2025-09-01,ACC0028,Savings,Transfer In,Transfer,ACH,1199.44,Posted
+TXN00915,2025-05-20,ACC0079,Savings,Transfer Out,Transfer,Mobile App,888.09,Posted
+TXN00646,2025-12-10,ACC0071,Checking,Deposit,Income,ATM,373.17,Posted
+TXN00010,2025-01-10,ACC0010,Checking,Purchase,Retail,Debit Card,76.31,Posted
+TXN00690,2025-03-31,ACC0077,Savings,Deposit,Income,ACH,3376.97,Posted
+TXN00281,2025-03-23,ACC0079,Savings,Withdrawal,Cash Withdrawal,ATM,553.12,Posted
+TXN00905,2025-03-06,ACC0037,Savings,Withdrawal,Cash Withdrawal,Branch,351.34,Posted
+TXN00726,2025-07-23,ACC0011,Checking,Deposit,Cash Deposit,ATM,560.06,Posted
+TXN00469,2025-09-16,ACC0011,Checking,Purchase,Utilities,Debit Card,90.49,Posted
+TXN00898,2025-12-27,ACC0005,Checking,Purchase,Utilities,Debit Card,244.55,Posted
+TXN00724,2025-07-05,ACC0035,Savings,Transfer Out,Transfer,Mobile App,1970.56,Posted
+TXN00423,2025-03-06,ACC0036,Checking,Transfer In,Transfer,Online,1848.74,Posted
+TXN00929,2025-12-25,ACC0050,Checking,Purchase,Transportation,Debit Card,219.15,Posted
+TXN00103,2025-08-06,ACC0071,Checking,Purchase,Retail,Online,491.85,Posted
+TXN00719,2025-06-29,ACC0003,Savings,Withdrawal,Cash Withdrawal,ATM,588.43,Posted
+TXN00277,2025-09-05,ACC0021,Checking,Purchase,Transportation,Debit Card,307.37,Posted
+TXN00340,2025-03-15,ACC0031,Savings,Deposit,Cash Deposit,Branch,3481.41,Posted
+TXN00222,2025-06-18,ACC0072,Savings,Deposit,Income,ATM,690.00,Posted
+TXN00944,2025-04-20,ACC0042,Savings,Transfer Out,Transfer,Online,129.50,Posted
+TXN00259,2025-05-08,ACC0041,Savings,Transfer In,Transfer,Mobile App,307.39,Posted
+TXN00155,2025-10-17,ACC0051,Savings,Deposit,Cash Deposit,Branch,277.13,Posted
+TXN00334,2025-08-26,ACC0003,Savings,Fee,Service Fee,System,29.58,Posted
+TXN00040,2025-05-20,ACC0040,Checking,Purchase,Retail,Debit Card,187.65,Posted
+TXN00178,2025-09-20,ACC0058,Checking,Withdrawal,Cash Withdrawal,ATM,409.06,Posted
+TXN00913,2025-08-11,ACC0034,Savings,Deposit,Cash Deposit,Branch,82.19,Posted
+TXN00219,2025-02-18,ACC0043,Checking,Deposit,Cash Deposit,Branch,2945.33,Posted
+TXN00244,2025-12-03,ACC0009,Savings,Deposit,Cash Deposit,ACH,3313.87,Posted
+TXN00272,2025-11-22,ACC0011,Checking,Purchase,Retail,Debit Card,363.99,Posted
+TXN00470,2025-08-11,ACC0076,Checking,Purchase,Dining,Online,437.13,Pending
+TXN00035,2025-11-15,ACC0035,Savings,Deposit,Income,ATM,2971.70,Declined
+TXN00641,2025-11-28,ACC0019,Savings,Deposit,Income,ATM,1976.27,Pending
+TXN00836,2025-10-08,ACC0077,Savings,Deposit,Income,ACH,1478.11,Posted
+TXN00650,2025-05-07,ACC0022,Checking,Deposit,Cash Deposit,Branch,1181.43,Posted
+TXN00049,2025-05-08,ACC0049,Checking,Withdrawal,Cash Withdrawal,Branch,194.85,Posted
+TXN00806,2025-01-16,ACC0050,Checking,Transfer In,Transfer,Online,1464.74,Pending
+TXN00368,2025-12-17,ACC0006,Checking,Transfer Out,Transfer,Online,744.98,Posted
+TXN00048,2025-04-01,ACC0048,Checking,Transfer Out, transfer ,Mobile App,1090.80,Posted
+TXN00381,2025-06-04,ACC0022,Checking,Deposit,Income,Unknown,1427.22,Posted
+TXN00561,2025-07-16,ACC0055,Checking,Transfer Out,Transfer,ACH,22.23,Posted
+TXN00647,2025-06-19,ACC0075,Checking,Purchase,Dining,Debit Card,237.05,Posted
+TXN00988,2025-05-28,ACC0062,Checking,Purchase,Retail,Online,34.01,Posted
+TXN00976,2025-12-27,ACC0023,Savings,Transfer In,Transfer,Online,185.65,Posted
+TXN00626,2025-04-20,ACC0045,Checking,Deposit,Cash Deposit,Branch,3497.78,Posted
+TXN00153,2025-06-04,ACC0033,Savings,Withdrawal,Cash Withdrawal,ATM,150.55,Declined
+TXN00025,2025-05-02,ACC0025,Savings,Transfer Out,Transfer,Online,445.97,Posted
+TXN00136,2025-09-17,ACC0054,Savings,Deposit,Cash Deposit,ATM,1420.75,Posted
+TXN00777,2025-12-20,ACC0041,Savings,Deposit,Income,ACH,1466.81,Posted
+TXN00986,2025-06-17,ACC0044,Checking,Purchase,Transportation,Online,321.60,Posted
+TXN00275,2025-11-24,ACC0074,Savings,Withdrawal,Cash Withdrawal,Branch,39.84,Posted
+TXN00039,2025-02-23,ACC0039,Savings,Transfer Out,Transfer,ACH,362.03,Posted
+TXN00972,2025-01-01,ACC0060,Checking,Purchase,Retail,Debit Card,414.11,Posted
+TXN00956,2025-01-15,ACC0023,Savings,Deposit,Income,ACH,2563.11,Posted
+TXN00446,2025-03-09,ACC0047,Savings,Transfer Out,Transfer,Mobile App,1024.07,Posted
+TXN00104,2025-04-29,ACC0035,Savings,Deposit,Cash Deposit,ACH,652.58,Posted
+TXN00766,2025-11-24,ACC0011,Checking,Purchase,Utilities,Online,42.78,Posted
+TXN00187,2025-10-15,ACC0072,Savings,Deposit,Income,Branch,2964.83,Posted
+TXN00154,2025-07-03,ACC0031,Savings,Withdrawal,Cash Withdrawal,ATM,396.70,Posted
+TXN00725,2025-01-12,ACC0022,Checking,Deposit,Cash Deposit,ATM,675.56,Posted
+TXN00967,2025-08-29,ACC0006,Checking,Deposit,Cash Deposit,Branch,2663.54,Posted
+TXN00174,2025-04-30,ACC0028,Savings,Transfer Out,Transfer,Mobile App,871.29,Posted
+TXN00342,2025-06-26,ACC0064,Savings,Deposit,Cash Deposit,ATM,3392.82,Posted
+TXN00987,2025-03-09,ACC0059,Savings,Deposit,Cash Deposit,ACH,1626.91,Posted
+TXN00416,2025-10-06,ACC0074,Savings,Deposit,Income,ATM,1943.41,Posted
+TXN00258,2025-02-09,ACC0048,Checking,Purchase,Retail,Online,379.12,Posted
+TXN00255,2025-11-23,ACC0008,Checking,Deposit,Income,ACH,2149.71,Posted
+TXN00480,2025-05-13,ACC0011,Checking,Purchase,Groceries,Debit Card,52.14,Posted
+TXN00106,2025-09-26,ACC0076,Checking,Transfer Out,Transfer,Online,1574.45,Posted
+TXN00346,2025-07-09,ACC0011,Checking,Transfer Out,Transfer,Online,252.38,Posted
+TXN00938,2025-04-19,ACC0006,Checking,Purchase,Utilities,Debit Card,431.50,Posted
+TXN00052,2025-02-05,ACC0052,Savings,Deposit,Cash Deposit,ATM,1483.41,Posted
+TXN00849,2025-05-11,ACC0026,Checking,Purchase,Transportation,Online,47.45,Posted
+TXN00597,2025-08-21,ACC0007,Checking,Withdrawal,Cash Withdrawal,Branch,237.56,Posted
+TXN00051,2025-04-27,ACC0051,Savings,Deposit,Income,Branch,1188.76,Posted
+TXN00294,2025-12-19,ACC0075,Checking,Purchase,Utilities,Online,415.39,Posted
+TXN00166,2025-01-20,ACC0018,Checking,Deposit,Income,ACH,1615.74,Declined
+TXN00958,2025-02-20,ACC0015,Checking,Purchase,Dining,Online,158.39,Posted
+TXN00293,2025-01-09,ACC0073,Savings,Deposit,Income,Branch,1951.25,Posted
+TXN00954,2025-01-23,ACC0023,Savings,Deposit,Cash Deposit,ACH,303.26,Posted
+TXN00163,2025-12-11,ACC0048,Checking,Purchase,Retail,Debit Card,174.81,Posted
+TXN00012,2025-09-30,ACC0012,Checking,Transfer Out,Transfer,ACH,339.67,Posted
+TXN00302,2025-12-20,ACC0037,Savings,Transfer In,Transfer,Mobile App,1858.08,Posted
+TXN00241,2025-12-07,ACC0074,Savings,Withdrawal,Cash Withdrawal,,457.92,Posted
+TXN00950,2025-01-20,ACC0023,Savings,Transfer In,Transfer,ACH,1573.09,Posted
+TXN00559,2025-05-21,ACC0008,Checking,Deposit,Income,ATM,1117.76,Posted
+TXN00137,2025-10-24,ACC0039,Savings,Transfer Out,Transfer,Mobile App,1739.99,Posted
+TXN00216,2025-06-25,ACC0058,Checking,Deposit,Income,ACH,462.12,Posted
+TXN00462,2025-05-25,ACC0009,Savings,Transfer Out,Transfer,Online,824.47,Posted
+TXN00264,2025-12-25,ACC0021,Checking,Purchase,Retail,Debit Card,420.92,Posted
+TXN00630,2025-07-11,ACC0067,Checking,Withdrawal,Cash Withdrawal,Branch,357.05,Posted
+TXN00217,2025-08-13,ACC0032,Checking,Purchase,Dining,Online,346.45,Posted
+TXN00443,2025-11-08,ACC0071,Checking,Purchase,Groceries,Online,189.72,Posted
+TXN00337,2025-12-11,ACC0005,Checking,Purchase,Dining,Debit Card,463.90,Posted
+TXN00236,2025-08-30,ACC0005,Checking,Purchase,Utilities,Online,459.17,Posted
+TXN00716,2025-10-15,ACC0063,Checking,Purchase,Groceries,Debit Card,375.13,Posted
+TXN00768,2025-09-23,ACC0010,Checking,Transfer Out,Transfer,ACH,264.59,Posted
+TXN00276,2025-12-17,ACC0062,Checking,Purchase,Groceries,Debit Card,269.13,Posted
+TXN00698,2025-05-05,ACC0049,Checking,Purchase,Utilities,Online,499.41,Posted
+TXN00087,2025-01-11,ACC0032,Checking,Deposit,Income,Branch,3277.58,Posted
+TXN00603,2025-09-16,ACC0059,Savings,Transfer In,Transfer,ACH,362.94,Pending
+TXN00059,2025-12-08,ACC0059,Savings,Transfer In,Transfer,ACH,1080.57,Posted
+TXN00755,2025-07-13,ACC0025,Savings,Deposit,Cash Deposit,ACH,1897.82,Posted
+TXN00445,2025-02-27,ACC0031,Savings,Withdrawal,Cash Withdrawal,ATM,177.99,Posted
+TXN00975,2025-07-07,ACC0007,Checking,Deposit,Cash Deposit,Branch,2459.78,Posted
+TXN00353,2025-04-24,ACC0053,Savings,Deposit,Cash Deposit,Branch,785.05,Posted
+TXN00467,2025-05-02,ACC0027,Checking,Purchase,Groceries,Debit Card,278.13,Posted
+TXN00713,2025-04-03,ACC0052,Savings,Deposit,Income,ACH,3015.83,Posted
+TXN00304,2025-03-16,ACC0045,Checking,Transfer Out,Transfer,Mobile App,771.40,Posted
+TXN00160,2025-09-04,ACC0033,Savings,Transfer Out,Transfer,Online,783.69,Posted
+TXN00332,2025-07-13,ACC0049,Checking,Purchase,Transportation,Debit Card,249.18,Posted
+TXN00121,2025-06-05,ACC0016,Checking,Purchase,Retail,Online,461.57,Posted
+TXN00645,2025-04-03,ACC0033,Savings,Deposit,Cash Deposit,ATM,2994.24,Posted
+TXN00837,2025-12-01,ACC0024,Savings,Deposit,Income,ATM,1849.86,Posted
+TXN00339,2025-04-30,ACC0065,Savings,Fee,Service Fee,System,31.96,Posted
+TXN00515,2025-07-23,ACC0015,Checking,Purchase,Retail,Debit Card,311.63,Posted
+TXN00894,2025-08-01,ACC0018,Checking,Purchase,Transportation,Online,301.86,Posted
+TXN00963,2025-04-23,ACC0022,Checking,Withdrawal,Cash Withdrawal,ATM,213.43,Posted
+TXN00183,2025-11-30,ACC0015,Checking,Transfer In,Transfer,Mobile App,1455.29,Posted
+TXN00736,2025-05-30,ACC0002,Checking,Withdrawal,Cash Withdrawal,Branch,411.25,Posted
+TXN00651,2025-06-19,ACC0047,Savings,Deposit,Cash Deposit,Branch,2536.34,Posted
+TXN00807,2025-12-03,ACC0044,Checking,Transfer In,Transfer,ACH,369.82,Posted
+TXN00195,2025-06-16,ACC0021,Checking,Purchase,Groceries,Debit Card,374.97,Posted
+TXN00175,2025-10-04,ACC0019,Savings,Fee,Service Fee,System,12.26,Posted
+TXN00321,2025-04-24,ACC0038,Checking,Purchase,Utilities,Debit Card,146.60,Pending
+TXN00935,2025-08-13,ACC0011,Checking,Transfer In,Transfer,Online,1937.60,Posted
+TXN00567,2025-03-09,ACC0003,Savings,Deposit,Income,ACH,1127.24,Posted
+TXN00679,2025-02-12,ACC0062,Checking,Withdrawal,Cash Withdrawal,Branch,205.64,Posted
+TXN00805,2025-05-01,ACC0046,Checking,Purchase,Groceries,,331.50,Posted
+TXN00380,2025-10-14,ACC0011,Checking,Purchase,Dining,Online,162.08,Posted
+TXN00587,2025-12-14,ACC0041,Savings,Deposit,Income,ATM,2771.55,Posted
+TXN00179,2025-11-26,ACC0067,Checking,Purchase,Utilities,Online,23.41,Posted
+TXN00660,2025-09-23,ACC0006,Checking,Purchase,Utilities,Debit Card,239.74,Posted
+TXN00756,2025-10-14,ACC0063,Checking,Purchase,Utilities,Debit Card,196.14,Posted
+TXN00047,2025-07-28,ACC0047,Savings,Transfer Out,Transfer,Online,1637.02,Posted
+TXN00029,2025-01-26,ACC0029,Checking,Purchase,Transportation,Debit Card,385.84,Posted
+TXN00063,2025-04-20,ACC0063,Checking,Purchase,Dining,Debit Card,338.00,Posted
+TXN00329,2025-10-24,ACC0001,Checking,Withdrawal,Cash Withdrawal,ATM,67.86,Posted
+TXN00939,2025-02-06,ACC0075,Checking,Deposit,Cash Deposit,ATM,213.34,Posted
+TXN00362,2025-09-26,ACC0014,Checking,Transfer Out,Transfer,Mobile App,400.32,Posted
+TXN00387,2025-06-16,ACC0074,Savings,Transfer Out,Transfer,Mobile App,995.80,Posted
+TXN00507,2025-01-18,ACC0021,Checking,Purchase,Retail,Debit Card,196.27,Posted
+TXN00270,2025-01-29,ACC0065,Savings,Transfer Out,Transfer,Online,335.48,Posted
+TXN00401,2025-10-10,ACC0032,Checking,Purchase,Utilities,Online,107.94,Posted
+TXN00952,2025-09-29,ACC0025,Savings,Deposit,Income,Branch,521.65,Posted
+TXN00519,2025-09-25,ACC0008,Checking,Transfer In,Transfer,ACH,1107.41,Pending
+TXN00161,2025-03-14,ACC0060,Checking,Transfer Out,Transfer,ACH,1986.96,Pending
+TXN00588,2025-12-19,ACC0044,Checking,Purchase,Utilities,Debit Card,462.13,Posted
+TXN00482,2025-08-10,ACC0022,Checking,Transfer Out,Transfer,Mobile App,1909.05,Posted
+TXN00555,2025-08-26,ACC0034,Savings,Transfer In,Transfer,Mobile App,318.75,Posted
+TXN00643,2025-06-06,ACC0071,Checking,Transfer Out,Transfer,Online,560.64,Posted
+TXN00500,2025-12-26,ACC0023,Savings,Transfer In,Transfer,Online,1511.65,Posted
+TXN00399,2025-12-23,ACC0061,Checking,Deposit,Cash Deposit,ACH,2392.12,Posted
+TXN00627,2025-11-13,ACC0028,Savings,Transfer Out,Transfer,Online,1400.67,Posted
+TXN00933,2025-05-29,ACC0059,Savings,Transfer Out,Transfer,Mobile App,1708.14,Posted
+TXN00714,2025-10-12,ACC0035,Savings,Transfer Out,Transfer,Online,1143.03,Posted
+TXN00794,2025-05-05,ACC0015,Checking,Withdrawal,Cash Withdrawal,ATM,426.98,Posted
+TXN00169,2025-04-22,ACC0005,Checking,Purchase,Dining,Online,293.57,Posted
+TXN00564,2025-09-15,ACC0017,Savings,Deposit,Income,ACH,3106.32,Posted
+TXN00182,2025-08-21,ACC0077,Savings,Transfer In,Transfer,ACH,1335.27,Posted
+TXN00817,2025-07-18,ACC0048,Checking,Deposit,Income,ACH,2596.59,Posted
+TXN00037,2025-03-22,ACC0037,Savings,Deposit,Cash Deposit,ATM,2317.34,Posted
+TXN00471,2025-07-21,ACC0034,Savings,Transfer Out,Transfer,Mobile App,1846.91,Posted
+TXN00924,2025-06-20,ACC0008,Checking,Purchase,Retail,Debit Card,42.36,Posted
+TXN00386,2025-04-01,ACC0026,Checking,Purchase,Retail,Online,263.99,Pending
+TXN00323,2025-12-15,ACC0028,Savings,Transfer Out,Transfer,ACH,1988.50,Posted
+TXN00461,2025-01-27,ACC0065,Savings,Transfer In,Transfer,Mobile App,480.14,Posted
+TXN00393,2025-02-13,ACC0069,Checking,Purchase,Retail,Debit Card,74.67,Posted
+TXN00704,2025-05-08,ACC0030,Checking,Deposit,Income,ACH,3263.22,Posted
+TXN00441,2025-03-13,ACC0012,Checking,Transfer In,Transfer,Mobile App,1982.49,Posted
+TXN00033,2025-04-15,ACC0033,Savings,Transfer Out,Transfer,Mobile App,1765.64,Posted
+TXN00019,2025-10-20,ACC0019,Savings,Deposit,Cash Deposit,,3041.00,Posted
+TXN00352,2025-08-29,ACC0060,Checking,Deposit,Cash Deposit,Branch,1698.94,Posted
+TXN00268,2025-06-12,ACC0010,Checking,Deposit,Cash Deposit,ATM,3387.70,Posted
+TXN00662,2025-03-31,ACC0075,Checking,Purchase,Retail,Debit Card,249.84,Posted
+TXN00881,2025-08-26,ACC0015,Checking,Purchase,Utilities,Debit Card,216.23,Posted
+TXN00577,2025-02-08,ACC0012,Checking,Withdrawal,Cash Withdrawal,ATM,494.19,Posted
+TXN00301,2025-05-07,ACC0062,Checking,Deposit,Income,Branch,1482.79,Posted
+TXN00207,2025-02-28,ACC0010,Checking,Purchase,Retail,Online,350.73,Posted
+TXN00798,2025-09-27,ACC0075,Checking,Transfer Out,Transfer,Mobile App,123.98,Posted
+TXN00844,2025-11-06,ACC0062,Checking,Purchase,Transportation,Online,466.21,Posted
+TXN00642,2025-01-22,ACC0072,Savings,Deposit,Cash Deposit,ATM,46.37,Posted
+TXN00122,2025-01-21,ACC0057,Savings,Deposit,Cash Deposit,ACH,2285.07,Posted
+TXN00697,2025-05-12,ACC0015,Checking,Withdrawal,Cash Withdrawal,Branch,594.16,Posted
+TXN00909,2025-03-20,ACC0077,Savings,Transfer Out,Transfer,Mobile App,1310.09,Posted
+TXN00157,2025-11-18,ACC0018,Checking,Purchase,Utilities,Debit Card,426.58,Posted
+TXN00981,2025-08-23,ACC0025,Savings,Transfer Out,Transfer,Mobile App,238.87,Posted
+TXN00392,2025-12-21,ACC0052,Savings,Transfer In,Transfer,ACH,1106.55,Posted
+TXN00616,2025-12-23,ACC0066,Savings,Transfer Out,Transfer,Mobile App,764.02,Posted
+TXN00868,2025-11-10,ACC0022,Checking,Deposit,Income,ACH,1795.96,Posted
+TXN00511,2025-10-04,ACC0053,Savings,Transfer In,Transfer,Online,705.37,Posted
+TXN00675,2025-09-01,ACC0078,Checking,Deposit,Income,ACH,3243.05,Posted
+TXN00813,2025-07-31,ACC0004,Checking,Withdrawal,Cash Withdrawal,ATM,289.51,Posted
+TXN00664,2025-01-04,ACC0062,Checking,Transfer In,Transfer,Online,1325.53,Posted
+TXN00031,2025-05-01,ACC0031,Savings,Deposit,Income,ATM,2136.94,Posted
+TXN00138,2025-06-20,ACC0069,Checking,Purchase,Utilities,Online,364.70,Posted
+TXN00237,2025-02-10,ACC0079,Savings,Deposit,Income,ATM,119.63,Posted
+TXN00510,2025-03-22,ACC0078,Checking,Transfer In,Transfer,Online,150.39,Posted
+TXN00502,2025-02-09,ACC0019,Savings,Deposit,Cash Deposit,ACH,1267.78,Posted
+TXN00257,2025-10-18,ACC0047,Savings,Deposit,Cash Deposit,Branch,189.79,Posted
+TXN00822,2025-08-22,ACC0067,Checking,Deposit,Income,ATM,242.38,Posted
+TXN00729,2025-05-26,ACC0030,Checking,Purchase,Dining,Debit Card,293.42,Posted
+TXN00466,2025-01-01,ACC0002,Checking,Transfer Out,Transfer,Online,1999.48,Posted
+TXN00151,2025-08-27,ACC0002,Checking,Transfer In,Transfer,Online,764.00,Posted
+TXN00592,2025-11-26,ACC0065,Savings,Deposit,Income,ACH,2005.15,Posted
+TXN00953,2025-04-10,ACC0027,Checking,Purchase,Utilities,Online,76.84,Posted
+TXN00793,2025-04-30,ACC0019,Savings,Withdrawal,Cash Withdrawal,ATM,150.86,Posted
+TXN00415,2025-08-23,ACC0069,Checking,Purchase,Utilities,Debit Card,373.70,Posted
+TXN00955,2025-11-12,ACC0056,Savings,Deposit,Income,ATM,2395.79,Posted
+TXN00808,2025-12-18,ACC0079,Savings,Transfer Out,Transfer,Mobile App,606.18,Posted
+TXN00410,2025-12-22,ACC0063,Checking,Purchase,Dining,Debit Card,425.87,Posted
+TXN00812,2025-03-02,ACC0009,Savings,Transfer In,Transfer,ACH,492.69,Posted
+TXN00286,2025-07-07,ACC0047,Savings,Transfer Out,Transfer,Mobile App,128.60,Posted
+TXN00512,2025-10-20,ACC0013,Checking,Deposit,Income,ACH,2901.81,Posted
+TXN00809,2025-06-18,ACC0040,Checking,Transfer Out,Transfer,ACH,1187.47,Posted
+TXN00239,2025-11-15,ACC0031,Savings,Withdrawal,Cash Withdrawal,ATM,319.57,Posted
+TXN00126,2025-06-20,ACC0061,Checking,Purchase,Dining,Online,213.40,Posted
+TXN00414,2025-01-16,ACC0022,Checking,Deposit,Cash Deposit,ACH,1176.20,Posted
+TXN00206,2025-06-08,ACC0011,Checking,Purchase,Retail,Debit Card,491.77,Posted
+TXN00347,2025-11-06,ACC0035,Savings,Deposit,Income,ACH,3181.04,Posted
+TXN00204,2025-06-16,ACC0052,Savings,Deposit,Cash Deposit,ATM,921.11,Posted
+TXN00373,2025-08-19,ACC0004,Checking,Purchase,Transportation,Online,324.52,Posted
+TXN00067,2025-11-19,ACC0067,Checking,Purchase,Utilities,Online,380.27,Posted
+TXN00173,2025-04-16,ACC0017,Savings,Transfer Out,Transfer,ACH,189.85,Posted
+TXN00767,2025-05-17,ACC0008,Checking,Withdrawal,Cash Withdrawal,Branch,366.69,Posted
+TXN00411,2025-04-06,ACC0063,Checking,Purchase,Transportation,Debit Card,209.16,Posted
+TXN00405,2025-02-28,ACC0042,Savings,Deposit,Cash Deposit,ATM,1395.48,Posted
+TXN00147,2025-01-15,ACC0022,Checking,Purchase,Groceries,Online,33.14,Posted
+TXN00830,2025-03-23,ACC0066,Savings,Transfer In,Transfer,Online,1002.68,Posted
+TXN00088,2025-04-22,ACC0015,Checking,Purchase,Retail,Debit Card,307.76,Posted
+TXN00738,2025-02-10,ACC0049,Checking,Deposit,Cash Deposit,Branch,2233.75,Posted
+TXN00449,2025-10-02,ACC0052,Savings,Deposit,Cash Deposit,ACH,2838.86,Posted
+TXN00406,2025-11-09,ACC0041,Savings,Transfer In,Transfer,Mobile App,1039.03,Posted
+TXN00108,2025-10-11,ACC0006,Checking,Transfer Out,Transfer,ACH,775.81,Posted
+TXN00852,2025-11-18,ACC0018,Checking,Purchase,Transportation,Online,304.87,Posted
+TXN00776,2025-06-04,ACC0067,Checking,Deposit,Income,ACH,54.43,Posted
+TXN00885,2025-04-11,ACC0079,Savings,Transfer In,Transfer,Mobile App,549.12,Posted
+TXN00377,2025-02-22,ACC0047,Savings,Transfer Out,Transfer,Mobile App,357.35,Posted
+TXN00832,2025-06-08,ACC0007,Checking,Purchase,Utilities,Online,481.51,Posted
+TXN00072,2025-03-23,ACC0072,Savings,Withdrawal,Cash Withdrawal,Branch,507.36,Posted
+TXN00194,2025-09-29,ACC0004,Checking,Deposit,Cash Deposit,Branch,1147.91,Posted
+TXN00439,2025-11-09,ACC0068,Savings,Transfer In,Transfer,ACH,1713.98,Posted
+TXN00298,2025-08-30,ACC0065,Savings,Transfer Out,Transfer,ACH,1938.95,Posted
+TXN00648,2025-04-10,ACC0037,Savings,Transfer In,Transfer,ACH,843.05,Posted
+TXN00882,2025-02-05,ACC0040,Checking,Transfer Out,Transfer,Mobile App,1578.30,Posted
+TXN00232,2025-03-24,ACC0037,Savings,Deposit,Income,Branch,1450.21,Posted
+TXN00928,2025-03-18,ACC0003,Savings,Transfer Out,Transfer,ACH,1721.44,Posted
+TXN00744,2025-01-17,ACC0060,Checking,Purchase,Dining,Debit Card,219.43,Posted
+TXN00615,2025-10-15,ACC0079,Savings,Transfer Out,Transfer,Online,598.00,Posted
+TXN00468,2025-04-29,ACC0036,Checking,Deposit,Cash Deposit,Branch,2745.03,Posted
+TXN00291,2025-09-21,ACC0059,Savings,Deposit,Cash Deposit,ACH,752.85,Posted
+TXN00395,2025-05-13,ACC0014,Checking,Deposit,Income,Branch,1183.92,Posted
+TXN00119,2025-11-28,ACC0015,Checking,Purchase,Dining,Debit Card,100.64,Posted
+TXN00873,2025-04-25,ACC0060,Checking,Purchase,Transportation,Online,97.18,Posted
+TXN00336,2025-01-09,ACC0054,Savings,Transfer In,Transfer,ACH,640.89,Posted
+TXN00085,2025-08-04,ACC0036,Checking,Withdrawal,Cash Withdrawal,ATM,185.32,Posted
+TXN00995,2025-10-17,ACC0074,Savings,Transfer In,Transfer,Mobile App,1919.83,Posted
+TXN00571,2025-11-19,ACC0027,Checking,Purchase,Groceries,Online,9.09,Posted
+TXN00923,2025-12-08,ACC0055,Checking,Purchase,Groceries,Online,214.94,Posted
+TXN00867,2025-05-19,ACC0045,Checking,Purchase,Retail,Debit Card,95.77,Pending
+TXN00508,2025-07-12,ACC0010,Checking,Purchase,Transportation,Debit Card,108.45,Posted
+TXN00140,2025-08-31,ACC0006,Checking,Purchase,Utilities,Online,465.17,Posted
+TXN00533,2025-02-15,ACC0054,Savings,Transfer In,Transfer,ACH,502.66,Posted
+TXN00113,2025-11-13,ACC0054,Savings,Transfer In,Transfer,Mobile App,601.62,Posted
+TXN00478,2025-05-08,ACC0072,Savings,Transfer Out,Transfer,Online,258.31,Posted
+TXN00696,2025-02-24,ACC0023,Savings,Withdrawal,Cash Withdrawal,Branch,386.10,Posted
+TXN00322,2025-11-07,ACC0059,Savings,Transfer Out,Transfer,ACH,989.43,Posted
+TXN00251,2025-09-23,ACC0064,Savings,Deposit,Cash Deposit,ACH,1418.38,Posted
+TXN00418,2025-06-28,ACC0005,Checking,Purchase,Groceries,Debit Card,60.00,Posted
+TXN00234,2025-07-11,ACC0007,Checking,Purchase,Groceries,Online,157.51,Posted
+TXN00973,2025-05-19,ACC0038,Checking,Purchase,Transportation,Debit Card,460.47,Pending
+TXN00663,2025-04-25,ACC0067,Checking,Purchase,Retail,Online,341.40,Posted
+TXN00919,2025-05-09,ACC0029,Checking,Purchase,Transportation,Debit Card,129.53,posted
+TXN00389,2025-08-25,ACC0071,Checking,Deposit,Cash Deposit,ATM,1119.16,Posted
+TXN00364,2025-04-26,ACC0032,Checking,Fee,Service Fee,System,14.28,Posted
+TXN00186,2025-02-13,ACC0009,Savings,Deposit,Cash Deposit,ACH,508.79,Posted
+TXN00110,2025-01-27,ACC0044,Checking,Deposit,Cash Deposit,ACH,1343.71,Pending
+TXN00451,2025-08-12,ACC0009,Savings,Deposit,Income,Branch,1271.14,Posted
+TXN00691,2025-01-18,ACC0067,Checking,Purchase,Dining,Debit Card,395.89,Posted
+TXN00604,2025-08-10,ACC0007,Checking,Purchase,Transportation,Debit Card,386.46,Posted
+TXN00376,2025-02-24,ACC0050,Checking,Purchase,Retail,Online,62.97,Posted
+TXN00908,2025-09-28,ACC0031,Savings,Withdrawal,Cash Withdrawal,ATM,584.92,Posted
+TXN00517,2025-05-15,ACC0034,Savings,Withdrawal,Cash Withdrawal,ATM,168.27,Posted
+TXN00220,2025-06-20,ACC0078,Checking,Transfer In,Transfer,Mobile App,223.65,Posted
+TXN00674,2025-04-14,ACC0017,Savings,Deposit,Cash Deposit,ACH,2760.51,Posted
+TXN00005,2025-08-28,ACC0005,Checking,Purchase,Transportation,Debit Card,349.76,Posted
+TXN00551,2025-11-23,ACC0029,Checking,Purchase,Retail,Online,314.77,Posted
+TXN00176,2025-07-03,ACC0004,Checking,Deposit,Income,ACH,1267.44,Posted
+TXN00773,2025-11-21,ACC0048,Checking,Purchase,Retail,Debit Card,285.19,Posted
+TXN00197,2025-08-01,ACC0063,Checking,Purchase,Transportation,Debit Card,182.02,Posted
+TXN00223,2025-01-10,ACC0055,Checking,Purchase,Dining,Online,240.63,Posted
+TXN00542,2025-11-28,ACC0061,Checking,Transfer Out,Transfer,Online,464.03,Posted
+TXN00015,2025-09-22,ACC0015,Checking,Purchase,Dining,Debit Card,298.88,posted
+TXN00593,2025-10-21,ACC0059,Savings,Withdrawal,Cash Withdrawal,Branch,313.66,Posted
+TXN00102,2025-12-21,ACC0038,Checking,Deposit,Cash Deposit,Branch,1295.61,Posted
+TXN00070,2025-08-26,ACC0070,Checking,Purchase,Transportation,Online,440.50,Posted
+TXN00584,2025-10-30,ACC0021,Checking,Deposit,Cash Deposit,ACH,2550.60,Posted
+TXN00518,2025-06-26,ACC0013,Checking,Deposit,Income,ATM,2858.75,Posted
+TXN00248,2025-10-06,ACC0051,Savings,Fee,Service Fee,System,21.39,Posted
+TXN00628,2025-11-25,ACC0045,Checking,Purchase,Dining,Debit Card,405.19,Posted
+TXN00513,2025-02-14,ACC0047,Savings,Deposit,Cash Deposit,ACH,1564.28,Posted
+TXN00165,2025-08-26,ACC0009,Savings,Transfer In,Transfer,Online,1847.83,Posted
+TXN00778,2025-03-21,ACC0005,Checking,Purchase,Transportation,Debit Card,93.70,Posted
+TXN00745,2025-02-06,ACC0035,Savings,Transfer Out,Transfer,Mobile App,1433.94,Posted
+TXN00779,2025-06-03,ACC0030,Checking,Purchase,Transportation,Debit Card,63.23,Posted
+TXN00970,2025-03-24,ACC0062,Checking,Purchase,Transportation,Debit Card,463.91,Posted
+TXN00820,2025-05-07,ACC0042,Savings,Transfer Out,Transfer,ACH,1130.81,Posted
+TXN00093,2025-01-07,ACC0065,Savings,Transfer In,Transfer,Mobile App,1111.15,Posted
+TXN00733,2025-02-15,ACC0070,Checking,Deposit,Cash Deposit,Branch,2336.62,Posted
+TXN00937,2025-08-19,ACC0064,Savings,Transfer In,Transfer,Mobile App,53.03,Posted
+TXN00687,2025-01-03,ACC0050,Checking,Transfer Out,Transfer,ACH,248.78,Posted
+TXN00190,2025-10-12,ACC0014,Checking,Purchase,Retail,Debit Card,243.88,Posted
+TXN00887,2025-10-26,ACC0045,Checking,Fee,Service Fee,System,2.33,Posted
+TXN00914,2025-12-16,ACC0041,Savings,Transfer Out,Transfer,Mobile App,117.52,Posted
+TXN00211,2025-08-15,ACC0057,Savings,Deposit,Cash Deposit,ATM,3330.27,Posted
+TXN00617,2025-12-17,ACC0050,Checking,Purchase,Groceries,Debit Card,207.90,Pending
+TXN00127,2025-05-28,ACC0053,Savings,Transfer In,Transfer,Mobile App,1746.92,Pending
+TXN00781,2025-01-20,ACC0077,Savings,Transfer In,Transfer,Online,1925.72,Posted
+TXN00011,2025-10-18,ACC0011,Checking,Deposit,Cash Deposit,ACH,432.91,Posted
+TXN00684,2025-09-05,ACC0048,Checking,Purchase,Transportation,Online,169.31,Declined
+TXN00787,2025-09-01,ACC0017,Savings,Deposit,Cash Deposit,Branch,3015.99,Posted
+TXN00904,2025-10-21,ACC0061,Checking,Purchase,Retail,Debit Card,36.82,Posted
+TXN00045,2025-08-09,ACC0045,Checking,Purchase,Retail,Debit Card,86.52,Posted
+TXN00260,2025-10-15,ACC0067,Checking,Purchase,Retail,Online,80.17,Posted
+TXN00732,2025-11-24,ACC0073,Savings,Withdrawal,Cash Withdrawal,Branch,439.12,Posted
+TXN00481,2025-02-17,ACC0057,Savings,Transfer Out,Transfer,Online,879.13,Posted
+TXN00061,2025-07-27,ACC0061,Checking,Purchase,Retail,Online,362.09,Posted
+TXN00608,2025-12-31,ACC0071,Checking,Transfer In,Transfer,Online,1941.52,Posted
+TXN00526,2025-10-18,ACC0054,Savings,Deposit,Income,ACH,3102.46,Posted
+TXN00676,2025-11-05,ACC0062,Checking,Purchase,Utilities,Online,356.42,Posted
+TXN00034,2025-12-10,ACC0034,Savings,Withdrawal,Cash Withdrawal,ATM,443.03,Posted
+TXN00111,2025-02-07,ACC0009,Savings,Withdrawal,Cash Withdrawal,ATM,398.15,Posted
+TXN00202,2025-01-22,ACC0051,Savings,Transfer Out,Transfer,Mobile App,1153.52,Posted
+TXN00880,2025-05-01,ACC0044,Checking,Purchase,Groceries,Online,116.43,Posted
+TXN00442,2025-03-13,ACC0055,Checking,Purchase,Groceries,Debit Card,165.38,Posted
+TXN00496,2025-07-06,ACC0015,Checking,Transfer In,Transfer,ACH,200.13,Posted
+TXN00020,2025-02-19,ACC0020,Savings,Deposit,Cash Deposit,Branch,3474.96,Posted
+TXN00080,2025-10-07,ACC0080,Savings,Transfer Out,Transfer,Online,1591.39,Posted
+TXN00115,2025-04-17,ACC0013,Checking,Transfer Out,Transfer,Online,1649.75,Posted
+TXN00743,2025-08-04,ACC0064,Savings,Deposit,Cash Deposit,Branch,1653.55,Posted
+TXN00436,2025-08-05,ACC0044,Checking,Withdrawal,Cash Withdrawal,ATM,474.84,Posted
+TXN00081,2025-01-15,ACC0035,Savings,Withdrawal,Cash Withdrawal,ATM,274.84,Posted
+TXN00134,2025-08-30,ACC0054,Savings,Transfer Out,Transfer,Mobile App,648.92,Posted
+TXN00215,2025-06-14,ACC0074,Savings,Transfer In,Transfer,Online,1595.98,Posted
+TXN00129,2025-01-28,ACC0070,Checking,Purchase,Transportation,Online,125.93,Posted
+TXN00315,2025-01-08,ACC0033,Savings,Transfer In,Transfer,ACH,1940.99,Posted
+TXN00233,2025-04-24,ACC0012,Checking,Transfer Out,Transfer,Mobile App,1192.60,Posted
+TXN00783,2025-04-27,ACC0016,Checking,Transfer In,Transfer,ACH,1969.99,Posted
+TXN00146,2025-02-20,ACC0012,Checking,Purchase,Groceries,Online,418.33,Posted
+TXN00831,2025-12-04,ACC0043,Checking,Purchase,Dining,Debit Card,101.36,Posted
+TXN00132,2025-07-28,ACC0071,Checking,Deposit,Income,Branch,508.68,Posted
+TXN00974,2025-06-21,ACC0011,Checking,Purchase,Transportation,Online,485.18,Posted
+TXN00122,2025-01-21,ACC0057,Savings,Deposit,Cash Deposit,ACH,2285.07,Posted
+TXN00848,2025-06-20,ACC0054,Savings,Withdrawal,Cash Withdrawal,ATM,249.14,Posted
+TXN00874,2025-12-25,ACC0047,Savings,Withdrawal,Cash Withdrawal,Branch,455.93,Posted
+TXN00727,2025-07-23,ACC0007,Checking,Deposit,Income,ACH,2767.17,Posted
+TXN00177,2025-08-04,ACC0034,Savings,Deposit,Income,Branch,2778.20,Posted
+TXN00351,2025-07-03,ACC0060,Checking,Purchase,Transportation,Online,205.12,Posted
+TXN00536,2025-04-13,ACC0023,Savings,Deposit,Cash Deposit,ACH,322.13,Posted
+TXN00612,2025-09-25,ACC0055,Checking,Withdrawal,Cash Withdrawal,ATM,89.77,Posted
+TXN00453,2025-12-26,ACC0002,Checking,Purchase,Retail,Online,10.43,Posted
+TXN00916,2025-12-12,ACC0075,Checking,Purchase,Transportation,Debit Card,493.92,Posted
+TXN00782,2025-06-21,ACC0008,Checking,Transfer Out,Transfer,Mobile App,922.07,Posted
+TXN00708,2025-09-02,ACC0068,Savings,Transfer Out,Transfer,Mobile App,1427.59,Posted
+TXN00320,2025-03-23,ACC0016,Checking,Purchase,Retail,Debit Card,268.69,Posted
+TXN00357,2025-01-31,ACC0070,Checking,Fee,Service Fee,System,23.46,Posted
+TXN00492,2025-06-30,ACC0004,Checking,Purchase,Transportation,Debit Card,375.01,Posted
+TXN00825,2025-12-20,ACC0079,Savings,Transfer Out,Transfer,ACH,1365.20,Posted
+TXN00135,2025-09-18,ACC0025,Savings,Transfer Out,Transfer,Mobile App,1966.36,Posted
+TXN00991,2025-04-16,ACC0034,Savings,Deposit,Cash Deposit,Branch,2969.05,Posted
+TXN00802,2025-09-06,ACC0013,Checking,Transfer Out,Transfer,Online,1575.27,Posted
+TXN00472,2025-02-08,ACC0058,Checking,Purchase,Transportation,Debit Card,135.84,Posted
+TXN00854,2025-04-17,ACC0072,Savings,Transfer In,Transfer,Online,1523.61,Posted
+TXN00117,2025-01-17,ACC0077,Savings,Withdrawal,Cash Withdrawal,Branch,171.70,Posted
+TXN00720,2025-12-11,ACC0037,Savings,Deposit,Cash Deposit,ACH,2696.19,Posted
+TXN00992,2025-10-04,ACC0019,Savings,Deposit,Income,ACH,872.47,Posted
+TXN00730,2025-07-02,ACC0004,Checking,Deposit,Cash Deposit,ATM,1724.99,Posted
+TXN00545,2025-07-23,ACC0067,Checking,Withdrawal,Cash Withdrawal,Branch,403.04,Posted
+TXN00539,2025-06-29,ACC0061,Checking,Purchase,Retail,Debit Card,228.60,Posted
+TXN00707,2025-09-19,ACC0063,Checking,Deposit,Income,ACH,1489.40,Posted
+TXN00629,2025-02-28,ACC0042,Savings,Withdrawal,Cash Withdrawal,ATM,272.88,Posted
+TXN00872,2025-02-17,ACC0060,Checking,Purchase,Utilities,Online,460.83,Posted
+TXN00193,2025-10-17,ACC0024,Savings,Transfer Out,Transfer,ACH,1733.18,Posted
+TXN00227,2025-07-06,ACC0057,Savings,Deposit,Cash Deposit,ATM,1265.34,Pending
+TXN00516,2025-07-09,ACC0070,Checking,Purchase,Utilities,Debit Card,252.98,Posted
+TXN00159,2025-10-04,ACC0023,Savings,Deposit,Cash Deposit,ACH,1938.14,Posted
+TXN00224,2025-03-12,ACC0063,Checking,Deposit,Income,ATM,832.35,Posted
+TXN00105,2025-12-20,ACC0069,Checking,Transfer Out,Transfer,Mobile App,495.35,Posted
+TXN00925,2025-04-13,ACC0057,Savings,Deposit,Cash Deposit,ACH,3219.73,Posted
+TXN00349,2025-04-08,ACC0002,Checking,Deposit,Cash Deposit,ACH,635.07,Posted
+TXN00422,2025-09-21,ACC0074,Savings,Deposit,Cash Deposit,ACH,519.25,Posted
+TXN00497,2025-06-15,ACC0013,Checking,Purchase,Utilities,Online,92.42,Pending
+TXN00941,2025-06-07,ACC0023,Savings,Transfer In,Transfer,ACH,265.04,Posted
+TXN00289,2025-07-07,ACC0044,Checking,Purchase,Transportation,Online,497.77,Posted
+TXN00531,2025-09-09,ACC0039,Savings,Deposit,Income,ACH,534.94,Pending
+TXN00888,2025-10-09,ACC0038,Checking,Deposit,Cash Deposit,ACH,298.54,Posted
+TXN00014,2025-12-20,ACC0014,Checking,Withdrawal,Cash Withdrawal,Branch,151.82,Posted
+TXN00911,2025-03-01,ACC0034,Savings,Transfer Out,Transfer,Mobile App,147.68,Posted
+TXN00361,2025-05-27,ACC0036,Checking,Purchase,Utilities,Debit Card,14.23,Posted
+TXN00594,2025-09-12,ACC0041,Savings,Deposit,Cash Deposit,Branch,3445.55,Posted
+TXN00548,2025-05-04,ACC0020,Savings,Transfer In,Transfer,ACH,158.83,Posted
+TXN00099,2025-11-02,ACC0044,Checking,Purchase,Transportation,Debit Card,462.52,Posted
+TXN00372,2025-04-29,ACC0007,Checking,Deposit,Cash Deposit,Branch,418.55,Posted
+TXN00851,2025-06-23,ACC0025,Savings,Deposit,Income,ATM,2531.90,Posted
+TXN00715,2025-01-05,ACC0020,Savings,Withdrawal,Cash Withdrawal,Branch,135.74,Posted
+TXN00788,2025-08-11,ACC0011,Checking,Purchase,Dining,Online,460.35,Posted
+TXN00278,2025-06-13,ACC0041,Savings,Transfer Out,Transfer,Mobile App,1934.66,Declined
+TXN00309,2025-04-13,ACC0061,Checking,Purchase,Retail,Online,498.39,Pending
+TXN00702,2025-09-01,ACC0071,Checking,Transfer Out,Transfer,Online,832.79,Posted
+TXN00324,2025-07-05,ACC0058,Checking,Purchase,Groceries,Debit Card,54.18,Posted
+TXN00331,2025-03-11,ACC0053,Savings,Deposit,Cash Deposit,Branch,3383.43,Pending
+TXN00557,2025-04-13,ACC0020,Savings,Deposit,Cash Deposit,ACH,1816.57,Posted
+TXN00172,2025-01-26,ACC0077,Savings,Fee,Service Fee,System,34.22,Posted
+TXN00771,2025-03-27,ACC0055,Checking,Transfer In,Transfer,ACH,482.89,Posted
+TXN00842,2025-12-22,ACC0061,Checking,Deposit,Cash Deposit,ATM,1458.74,Posted
+TXN00097,2025-05-05,ACC0036,Checking,Transfer In,Transfer,Mobile App,1977.32,Posted
+TXN00846,2025-04-03,ACC0064,Savings,Withdrawal,Cash Withdrawal,ATM,599.11,Posted
+TXN00188,2025-08-05,ACC0046,Checking,Transfer In,Transfer,ACH,1900.21,Posted
+TXN00834,2025-09-13,ACC0059,Savings,Withdrawal,Cash Withdrawal,ATM,376.18,Posted
+TXN00785,2025-03-20,ACC0065,Savings,Transfer In,Transfer,Mobile App,142.43,Posted
+TXN00199,2025-11-03,ACC0006,Checking,Deposit,Cash Deposit,ACH,307.21,Posted
+TXN00527,2025-05-27,ACC0073,Savings,Transfer Out,Transfer,Mobile App,1414.13,Posted
+TXN00079,2025-06-30,ACC0079,Savings,Deposit,Cash Deposit,ATM,1585.59,Posted
+TXN00897,2025-05-18,ACC0031,Savings,Transfer In,Transfer,Online,1086.98,Posted
+TXN00543,2025-06-06,ACC0033,Savings,Transfer In,Transfer,Mobile App,1878.40,Pending
+TXN00299,2025-12-06,ACC0027,Checking,Purchase,Retail,Debit Card,316.50,Posted
+TXN00883,2025-02-01,ACC0064,Savings,Transfer In,Transfer,ACH,247.32,Posted
+TXN00050,2025-08-29,ACC0050,Checking,Transfer In,Transfer,Mobile App,593.09,Posted
+TXN00365,2025-07-13,ACC0012,Checking,Purchase,Groceries,Debit Card,365.21,Posted
+TXN00860,2025-09-26,ACC0044,Checking,Transfer Out,Transfer,Online,823.58,Posted
+TXN00430,2025-08-24,ACC0006,Checking,Deposit,Income,Branch,105.36,Posted
+TXN00949,2025-11-24,ACC0017,Savings,Deposit,Cash Deposit,ACH,1440.55,Posted
+TXN00934,2025-07-19,ACC0025,Savings,Deposit,Cash Deposit,Branch,579.77,Posted
+TXN00055,2025-08-11,ACC0055,Checking,Deposit,Cash Deposit,Branch,1832.39,Posted
+TXN00008,2025-09-17,ACC0008,Checking,Withdrawal,Cash Withdrawal,ATM,89.73,Posted
+TXN00983,2025-11-18,ACC0027,Checking,Purchase,Transportation,Debit Card,17.87,Posted
+TXN00139,2025-12-24,ACC0042,Savings,Transfer Out,Transfer,Mobile App,636.01,Posted
+TXN00710,2025-07-14,ACC0002,Checking,Purchase,Retail,Online,383.76,Posted
+TXN00473,2025-08-19,ACC0020,Savings,Deposit,Income,ATM,2463.47,Posted
+TXN00328,2025-08-25,ACC0073,Savings,Deposit,Cash Deposit,Branch,1635.69,Posted
+TXN00150,2025-08-25,ACC0075,Checking,Deposit,Cash Deposit,ATM,3364.45,Posted
+TXN00060,2025-08-04,ACC0060,Checking,Deposit,Income,ATM,2007.81,Posted
+TXN00839,2025-03-24,ACC0054,Savings,Fee,Service Fee,System,29.52,Posted
+TXN00167,2025-03-11,ACC0031,Savings,Transfer Out,Transfer,ACH,1028.81,Posted
+TXN00266,2025-07-08,ACC0047,Savings,Transfer In,Transfer,ACH,1235.27,Posted
+TXN00018,2025-05-02,ACC0018,Checking,Deposit,Income,ATM,1480.02,Posted
+TXN00590,2025-03-22,ACC0002,Checking,Purchase,Utilities,Debit Card,334.32,Posted
+TXN00751,2025-05-05,ACC0016,Checking,Purchase,Transportation,Online,8.85,Pending
+TXN00960,2025-08-21,ACC0028,Savings,Transfer Out,Transfer,Mobile App,476.77,Posted
+TXN00383,2025-09-11,ACC0032,Checking,Purchase,Utilities,Debit Card,392.15,Posted
+TXN00878,2025-05-03,ACC0052,Savings,Transfer In,Transfer,Mobile App,1637.58,Posted
+TXN00711,2025-05-02,ACC0024,Savings,Transfer In,Transfer,Mobile App,716.23,Posted
+TXN00488,2025-11-02,ACC0024,Savings,Deposit,Cash Deposit,ACH,1168.29,Posted
+TXN00703,2025-04-13,ACC0025,Savings,Withdrawal,Cash Withdrawal,ATM,173.91,Posted
+TXN00644,2025-09-20,ACC0053,Savings,Transfer Out,Transfer,ACH,383.43,Posted
+TXN00265,2025-03-13,ACC0016,Checking,Fee,Service Fee,System,11.69,Posted
+TXN00447,2025-08-30,ACC0070,Checking,Purchase,Groceries,Debit Card,50.83,Posted
+TXN00580,2025-01-24,ACC0015,Checking,Deposit,Income,Branch,70.71,Posted
+TXN00493,2025-03-31,ACC0064,Savings,Transfer In,Transfer,Online,1295.64,Posted
+TXN00596,2025-12-02,ACC0066,Savings,Transfer In,Transfer,Mobile App,1770.22,Posted
+TXN00371,2025-03-13,ACC0070,Checking,Purchase,Transportation,Online,454.74,Posted
+TXN00764,2025-07-18,ACC0005,Checking,Purchase,Transportation,Online,434.17,Posted
+TXN00614,2025-10-05,ACC0038,Checking,Deposit,Cash Deposit,ACH,189.37,Posted
+TXN00069,2025-12-23,ACC0069,Checking,Deposit,Income,ACH,2735.59,Posted
+TXN00505,2025-08-13,ACC0001,Checking,Deposit,Cash Deposit,Branch,2220.19,Pending
+TXN00284,2025-01-26,ACC0075,Checking,Purchase,Utilities,Online,187.38,Posted
+TXN00784,2025-09-26,ACC0049,Checking,Deposit,Income,Branch,235.91,Posted
+TXN00123,2025-12-12,ACC0012,Checking,Deposit,Income,ATM,3035.69,Posted
+TXN00030,2025-09-18,ACC0030,Checking,Deposit,Income,Unknown,440.01,Posted
+TXN00251,2025-09-23,ACC0064,Savings,Deposit,Cash Deposit,ACH,1418.38,Posted
+TXN00661,2025-06-15,ACC0006,Checking,Fee,Service Fee,System,6.22,Posted
+TXN00705,2025-12-06,ACC0011,Checking,Purchase,Transportation,Debit Card,325.87,Posted
+TXN00504,2025-05-08,ACC0002,Checking,Purchase,Retail,Debit Card,457.27,Posted
+TXN00184,2025-07-31,ACC0058,Checking,Transfer In,Transfer,Mobile App,898.48,Posted
+TXN00428,2025-08-08,ACC0069,Checking,Purchase,Retail,Online,141.83,Posted
+TXN00295,2025-01-27,ACC0075,Checking,Purchase,Transportation,Online,385.41,Posted
+TXN00682,2025-10-02,ACC0075,Checking,Purchase,Transportation,Online,280.58,Posted
+TXN00670,2025-11-03,ACC0067,Checking,Transfer Out,Transfer,Online,1487.45,Posted
+TXN00128,2025-06-15,ACC0012,Checking,Purchase,Utilities,Debit Card,78.97,Pending
+TXN00484,2025-11-12,ACC0005,Checking,Purchase,Utilities,Online,164.07,Posted
+TXN00652,2025-03-31,ACC0063,Checking,Purchase,Retail,Debit Card,426.06,Posted
+TXN00876,2025-11-06,ACC0037,Savings,Transfer Out,Transfer,Mobile App,1516.48,Posted
+TXN00656,2025-10-29,ACC0051,Savings,Deposit,Income,Branch,1545.67,Posted
+TXN00308,2025-03-12,ACC0061,Checking,Deposit,Income,Branch,47.16,Pending
+TXN00269,2025-10-10,ACC0067,Checking,Purchase,Dining,Online,422.29,Posted
+TXN00158,2025-03-09,ACC0075,Checking,Purchase,Retail,Online,62.06,Posted
+TXN00003,2025-03-12,ACC0003,Savings,Deposit,Income,ACH,2691.38,Posted
+TXN00811,2025-03-16,ACC0056,Savings,Fee,Service Fee,System,28.87,Posted
+TXN00028,2025-04-22,ACC0028,Savings,Deposit,Income,ATM,326.62,Posted
+TXN00230,2025-03-24,ACC0065,Savings,Transfer In,Transfer,Mobile App,533.49,Posted
+TXN00475,2025-12-18,ACC0012,Checking,Deposit,Income,ACH,1614.96,Posted
+TXN00758,2025-09-29,ACC0071,Checking,Deposit,Cash Deposit,ATM,832.77,Posted
+TXN00573,2025-02-28,ACC0080,Savings,Deposit,Income,Branch,577.12,Posted
+TXN00506,2025-07-12,ACC0049,Checking,Purchase,Transportation,Debit Card,69.47,Posted
+TXN00312,2025-05-29,ACC0024,Savings,Transfer Out,Transfer,Mobile App,108.21,Posted
+TXN00600,2025-07-29,ACC0018,Checking,Withdrawal,Cash Withdrawal,ATM,90.09,Posted
+TXN00855,2025-01-16,ACC0020,Savings,Deposit,Income,ATM,1798.13,Declined
+TXN00310,2025-02-15,ACC0008,Checking,Transfer Out,Transfer,Online,1719.96,Posted
+TXN00847,2025-08-27,ACC0001,Checking,Deposit,Income,ATM,3299.21,Posted
+TXN00843,2025-11-10,ACC0027,Checking,Purchase,Transportation,Debit Card,41.13,Posted
+TXN00044,2025-02-08,ACC0044,Checking,Deposit,Cash Deposit,ATM,801.47,Posted
+TXN00957,2025-06-16,ACC0057,Savings,Transfer In,Transfer,Online,1108.55,Posted
+TXN00568,2025-01-20,ACC0047,Savings,Transfer In,Transfer,ACH,993.54,Posted
+TXN00297,2025-08-03,ACC0003,Savings,Withdrawal,Cash Withdrawal,Branch,119.24,Posted
+TXN00391,2025-08-05,ACC0033,Savings,Transfer In,Transfer,ACH,998.25,Posted
+TXN00853,2025-07-31,ACC0060,Checking,Withdrawal,Cash Withdrawal,Branch,506.66,Posted
+TXN00191,2025-11-15,ACC0055,Checking,Transfer In,Transfer,ACH,1618.44,Posted
+TXN00205,2025-02-24,ACC0047,Savings,Deposit,Cash Deposit,ATM,1295.67,Posted
+TXN00141,2025-01-19,ACC0020,Savings,Withdrawal,Cash Withdrawal,ATM,102.73,Posted
+TXN00774,2025-07-12,ACC0073,Savings,Transfer In,Transfer,Mobile App,1452.41,Posted
+TXN00582,2025-07-25,ACC0044,Checking,Deposit,Cash Deposit,Branch,2118.46,Pending
+TXN00728,2025-02-13,ACC0034,Savings,Transfer In,Transfer,Mobile App,1726.60,Posted
+TXN00474,2025-04-17,ACC0046,Checking,Transfer Out,Transfer,Online,1194.67,Posted
+TXN00570,2025-07-14,ACC0015,Checking,Purchase,Utilities,Debit Card,83.99,Posted
+TXN00180,2025-09-09,ACC0055,Checking,Purchase,Groceries,Debit Card,469.87,Posted
+TXN00917,2025-12-20,ACC0067,Checking,Purchase,Groceries,Debit Card,120.91,Posted
+TXN00280,2025-05-07,ACC0016,Checking,Purchase,Retail,Online,95.32,Posted
+TXN00655,2025-10-04,ACC0071,Checking,Purchase,Dining,Online,312.39,Posted
+TXN00420,2025-04-16,ACC0079,Savings,Deposit,Cash Deposit,ATM,1104.97,Posted
+TXN00007,2025-08-11,ACC0007,Checking,Deposit,Cash Deposit,ATM,849.20,Posted
+TXN00091,2025-11-18,ACC0076,Checking,Purchase,Retail,Debit Card,162.15,Posted
+TXN00385,2025-11-30,ACC0057,Savings,Deposit,Cash Deposit,ATM,3136.33,Posted
+TXN00775,2025-07-23,ACC0058,Checking,Purchase,Retail,Debit Card,3.12,Posted
+TXN00605,2025-03-07,ACC0075,Checking,Deposit,Cash Deposit,ATM,562.92,Posted
+TXN00068,2025-03-17,ACC0068,Savings,Withdrawal,Cash Withdrawal,Branch,449.95,Posted
+TXN00344,2025-12-29,ACC0029,Checking,Purchase,Groceries,Online,97.60,Posted
+TXN00538,2025-05-04,ACC0016,Checking,Purchase,Utilities,Debit Card,247.09,Posted
+TXN00889,2025-05-01,ACC0037,Savings,Transfer Out,Transfer,ACH,1141.71,Posted
+TXN00487,2025-06-26,ACC0070,Checking,Withdrawal,Cash Withdrawal,Branch,390.70,Posted
+TXN00311,2025-04-01,ACC0054,Savings,Transfer Out,Transfer,Mobile App,105.26,Declined
+TXN00213,2025-02-09,ACC0048,Checking,Transfer In,Transfer,ACH,1699.95,Posted
+TXN00148,2025-03-16,ACC0046,Checking,Purchase,Transportation,Debit Card,163.03,Posted
+TXN00089,2025-02-28,ACC0078,Checking,Purchase,Groceries,Debit Card,110.32,Pending
+TXN00613,2025-03-24,ACC0008,Checking,Deposit,Income,ACH,1522.69,Posted
+TXN00602,2025-08-01,ACC0044,Checking,Deposit,Income,Branch,263.79,Posted
+TXN00856,2025-11-01,ACC0078,Checking,Purchase, retail ,Online,79.57,Posted
+TXN00994,2025-06-19,ACC0070,Checking,Transfer Out,Transfer,Mobile App,1706.71,Posted
+TXN00425,2025-02-08,ACC0054,Savings,Deposit,Income,Branch,3342.03,Posted
+TXN00747,2025-01-18,ACC0032,Checking,Withdrawal,Cash Withdrawal,ATM,150.53,Posted
+TXN00435,2025-09-23,ACC0017,Savings,Transfer In,Transfer,ACH,1792.53,Posted
+TXN00930,2025-09-09,ACC0066,Savings,Transfer In,Transfer,ACH,1263.41,Posted
+TXN00826,2025-09-14,ACC0058,Checking,Deposit,Income,Branch,613.34,Posted
+TXN00168,2025-12-02,ACC0020,Savings,Transfer Out,Transfer,Mobile App,269.57,Posted
+TXN00296,2025-05-05,ACC0019,Savings,Transfer Out,Transfer,Online,92.76,Posted
+TXN00454,2025-05-18,ACC0022,Checking,Purchase,Groceries,Online,483.33,Posted
+TXN00823,2025-01-21,ACC0069,Checking,Purchase,Groceries,Debit Card,368.49,Posted
+TXN00426,2025-12-22,ACC0066,Savings,Transfer Out,Transfer,Mobile App,977.49,Posted
+TXN00760,2025-11-14,ACC0080,Savings,Transfer Out,Transfer,ACH,635.96,Posted
+TXN00455,2025-02-02,ACC0055,Checking,Purchase,Transportation,Debit Card,175.32,Posted
+TXN00910,2025-11-23,ACC0031,Savings,Transfer In,Transfer,Online,448.52,Posted
+TXN00746,2025-03-04,ACC0049,Checking,Withdrawal,Cash Withdrawal,Branch,523.41,Posted
+TXN00221,2025-12-24,ACC0040,Checking,Transfer Out,Transfer,Mobile App,1745.74,Posted
+TXN00961,2025-05-19,ACC0025,Savings,Transfer In,Transfer,ACH,540.08,Posted
+TXN00575,2025-04-17,ACC0071,Checking,Purchase,Retail,Debit Card,454.02,Posted
+TXN00896,2025-08-06,ACC0046,Checking,Deposit,Cash Deposit,ATM,3189.70,Posted
+TXN00964,2025-09-25,ACC0012,Checking,Purchase,Dining,Online,323.61,Posted
+TXN00990,2025-03-01,ACC0020,Savings,Deposit,Income,Branch,235.75,Declined
+TXN00360,2025-09-30,ACC0063,Checking,Deposit,Income,ATM,2912.20,Posted
+TXN00354,2025-04-28,ACC0020,Savings,Deposit,Income,Branch,2011.45,Posted
+TXN00292,2025-06-03,ACC0051,Savings,Fee,Service Fee,System,26.31,Posted
+TXN00013,2025-09-28,ACC0013,Checking,Deposit,Income,ATM,3200.29,Posted
+TXN00382,2025-06-03,ACC0056,Savings,Deposit,Cash Deposit,Branch,2558.76,Posted
+TXN00396,2025-12-14,ACC0048,Checking,Purchase,Dining,Online,388.73,Posted
+TXN00379,2025-06-16,ACC0012,Checking,Purchase,Utilities,Online,255.46,Posted
+TXN00438,2025-03-10,ACC0049,Checking,Withdrawal,Cash Withdrawal,ATM,440.46,Declined
+TXN00875,2025-09-01,ACC0063,Checking,Deposit,Cash Deposit,ACH,611.85,Posted
+TXN00734,2025-01-01,ACC0020,Savings,Deposit,Income,Branch,2763.68,Posted
+TXN00152,2025-10-28,ACC0057,Savings,Transfer Out,Transfer,ACH,794.21,Posted
+TXN00408,2025-05-03,ACC0018,Checking,Purchase,Retail,Debit Card,203.13,Posted
+TXN00370,2025-05-04,ACC0039,Savings,Deposit,Cash Deposit,ATM,2991.11,Posted
+TXN00683,2025-07-31,ACC0051,Savings,Transfer Out,Transfer,Online,1457.30,Posted
+TXN00931,2025-12-19,ACC0029,Checking,Deposit,Cash Deposit,Branch,2547.41,Posted
+TXN00058,2025-12-07,ACC0058,Checking,Purchase,Groceries,Online,219.39,Posted
+TXN00524,2025-10-10,ACC0050,Checking,Purchase,Transportation,Online,216.73,Posted
+TXN00620,2025-12-16,ACC0058,Checking,Deposit,Income,ATM,410.43,Posted
+TXN00618,2025-08-15,ACC0033,Savings,Deposit,Cash Deposit,ATM,1202.52,Posted
+TXN00326,2025-12-15,ACC0067,Checking,Purchase,Utilities,Debit Card,137.61,Posted
+TXN00503,2025-12-10,ACC0012,Checking,Withdrawal,Cash Withdrawal,Branch,438.84,Posted
+TXN00977,2025-02-28,ACC0043,Checking,Deposit,Income,ATM,3422.83,Posted
+TXN00404,2025-12-27,ACC0028,Savings,Deposit,Income,Branch,348.01,Posted
+TXN00525,2025-11-16,ACC0002,Checking,Withdrawal,Cash Withdrawal,ATM,405.07,Posted
+TXN00090,2025-07-12,ACC0040,Checking,Purchase,Dining,Debit Card,262.95,Pending
+TXN00688,2025-05-15,ACC0056,Savings,Deposit,Income,ATM,1182.71,Posted
+TXN00694,2025-10-09,ACC0009,Savings,Transfer Out,Transfer,Mobile App,755.78,Posted
+TXN00984,2025-08-16,ACC0061,Checking,Purchase,Retail,Debit Card,486.46,Posted
+TXN00870,2025-12-27,ACC0055,Checking,Purchase,Utilities,Online,393.67,Posted
+TXN00552,2025-10-13,ACC0022,Checking,Transfer In,Transfer,Online,484.83,Posted
+TXN00086,2025-06-29,ACC0070,Checking,Deposit,Income,ACH,1195.56,Posted
+TXN00024,2025-10-09,ACC0024,Savings,Transfer Out,Transfer,Online,266.66,Posted
+TXN00201,2025-09-30,ACC0023,Savings,Deposit,Cash Deposit,ACH,1226.44,Posted
+TXN00285,2025-02-25,ACC0069,Checking,Deposit,Cash Deposit,ATM,2279.30,Posted
+TXN00786,2025-02-16,ACC0077,Savings,Transfer In,Transfer,Online,592.18,Posted
+TXN00959,2025-10-27,ACC0029,Checking,Deposit,Cash Deposit,ACH,2559.69,Posted
+TXN00801,2025-11-29,ACC0038,Checking,Transfer In,Transfer,ACH,1023.24,Posted
+TXN00228,2025-05-03,ACC0058,Checking,Deposit,Cash Deposit,ACH,1642.50,Pending
+TXN00540,2025-01-26,ACC0037,Savings,Deposit,Income,ACH,874.10,Posted
+TXN00598,2025-12-04,ACC0058,Checking,Deposit,Cash Deposit,ATM,1182.59,Posted
+TXN00200,2025-05-29,ACC0018,Checking,Withdrawal,Cash Withdrawal,Branch,235.03,Posted
+TXN00657,2025-12-06,ACC0047,Savings,Transfer In,Transfer,ACH,636.21,Posted
+TXN00623,2025-11-02,ACC0020,Savings,Transfer Out,Transfer,Mobile App,143.31,Posted
+TXN00057,2025-08-12,ACC0057,Savings,Deposit,Income,Branch,28.86,Posted
+TXN00335,2025-06-27,ACC0030,Checking,Purchase,Groceries,Debit Card,104.66,Posted
+TXN00095,2025-05-19,ACC0067,Checking,Transfer Out,Transfer,Mobile App,1624.57,Posted
+TXN00366,2025-08-11,ACC0011,Checking,Purchase,Transportation,Debit Card,425.64,Posted
+TXN00457,2025-02-22,ACC0021,Checking,Purchase,Groceries,Debit Card,379.11,Posted
+TXN00226,2025-04-03,ACC0049,Checking,Deposit,Income,ATM,3295.43,Posted
+TXN00862,2025-06-09,ACC0067,Checking,Deposit,Income,Branch,250.84,Posted
+TXN00633,2025-08-06,ACC0028,Savings,Transfer Out,Transfer,ACH,282.43,Posted
+TXN00412,2025-09-06,ACC0046,Checking,Transfer Out,Transfer,ACH,367.91,Posted
+TXN00026,2025-01-31,ACC0026,Checking,Transfer In,Transfer,Mobile App,441.58,Posted
+TXN00316,2025-11-24,ACC0025,Savings,Deposit,Cash Deposit,ACH,2145.93,Posted
+TXN00120,2025-06-07,ACC0008,Checking,Deposit,Cash Deposit,Branch,3139.74,Posted
+TXN00565,2025-08-22,ACC0039,Savings,Transfer Out,Transfer,Mobile App,1917.96,Posted
+TXN00695,2025-04-10,ACC0036,Checking,Deposit,Income,Branch,2404.24,Posted
+TXN00143,2025-05-16,ACC0020,Savings,Deposit,Cash Deposit,ATM,1795.03,Posted
+TXN00042,2025-05-22,ACC0042,Savings,Transfer In,Transfer,ACH,125.57,Posted
+TXN00922,2025-08-28,ACC0024,Savings,Deposit,Cash Deposit,Branch,3482.80,Posted
+TXN00491,2025-10-31,ACC0023,Savings,Deposit,Cash Deposit,ATM,1687.25,Posted
+TXN00750,2025-08-11,ACC0015,Checking,Deposit,Cash Deposit,ATM,1721.38,Posted
+TXN00116,2025-02-08,ACC0031,Savings,Deposit,Cash Deposit,ATM,840.68,Posted
+TXN00706,2025-06-11,ACC0062,Checking,Purchase,Transportation,Online,325.66,Posted
